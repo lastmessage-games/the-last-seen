@@ -1,0 +1,158 @@
+/* LAST-SEEN game layer: sticky-note goal, notebook, deductions, recordings, endings.
+   Everything lives under .ls-* so it cannot clash with the shell's classes. */
+#screen { position: relative; }
+
+/* Sticky note on the home screen (the current goal). */
+#ls-sticky {
+  position: absolute; z-index: 40; right: 10px; bottom: 62px; width: 148px;
+  background: #fff7ae; color: #3a3200; border: 1px solid #d8c95a;
+  box-shadow: 0 2px 6px rgba(0,0,0,.45); padding: 8px 9px; cursor: pointer;
+  transform: rotate(-2deg); font-size: 12px; line-height: 1.45; text-align: right;
+  direction: rtl; border-radius: 2px; font-family: inherit;
+}
+#ls-sticky b { display: block; font-size: 12.5px; margin-bottom: 2px; }
+#ls-sticky small { color: #6b5f00; }
+
+/* Full-screen engine overlay (notebook, deductions, recordings, endings). */
+#ls-overlay-root {
+  position: absolute; inset: 0; z-index: 60; display: none;
+  background: rgba(0,0,0,.62); align-items: center; justify-content: center;
+}
+#ls-overlay-root.open { display: flex; }
+.ls-sheet {
+  width: 88%; max-height: 88%; overflow-y: auto; background: #1c1c1e; color: #f0f0f0;
+  border: 1px solid #444; border-radius: 4px; padding: 14px; direction: rtl;
+  text-align: right; font-size: 14px; line-height: 1.6; box-shadow: 0 6px 24px rgba(0,0,0,.6);
+}
+.ls-sheet h2 { font-size: 17px; margin: 0 0 6px; color: #33b5e5; }
+.ls-sheet h3 { font-size: 14px; margin: 14px 0 4px; color: #f7c948; }
+.ls-sheet p { margin: 4px 0; }
+.ls-sheet .ls-close {
+  float: left; background: none; border: none; color: #aaa; font-size: 20px;
+  cursor: pointer; padding: 0 2px; line-height: 1;
+}
+.ls-btn {
+  display: block; width: 100%; margin: 8px 0; padding: 10px 12px; text-align: right;
+  background: #2b2b2e; color: #fff; border: 1px solid #555; border-radius: 3px;
+  font-size: 14px; cursor: pointer; font-family: inherit; line-height: 1.5;
+}
+.ls-btn:hover { background: #38383c; }
+.ls-btn.primary { background: #0a5a7a; border-color: #33b5e5; }
+.ls-btn:disabled { opacity: .45; cursor: default; }
+.ls-btn .ls-sub { display: block; font-size: 12px; color: #bbb; }
+.ls-opt { text-align: right; }
+.ls-wrong { color: #ff8a80; margin: 6px 0; }
+.ls-ok { color: #8dff9e; margin: 6px 0; }
+.ls-muted { color: #aaa; font-size: 12.5px; }
+.ls-badge {
+  display: inline-block; background: #7a5a00; color: #ffe082; border-radius: 3px;
+  font-size: 11.5px; padding: 1px 7px; margin-inline-start: 6px;
+}
+.ls-pack-row {
+  display: flex; align-items: center; gap: 8px; padding: 7px 0;
+  border-bottom: 1px solid #333;
+}
+.ls-pack-row span { flex: 1; }
+.ls-pack-row small { display: block; color: #aaa; font-size: 12px; }
+.ls-pin-mini {
+  background: #2b2b2e; color: #fff; border: 1px solid #555; border-radius: 3px;
+  padding: 5px 9px; font-size: 12.5px; cursor: pointer; white-space: nowrap; font-family: inherit;
+}
+.ls-pin-mini.pinned { background: #1d5c2e; border-color: #4caf50; }
+.ls-t1-row {
+  display: flex; align-items: center; gap: 6px; padding: 7px 4px;
+  border-bottom: 1px solid #333;
+}
+.ls-t1-row span { flex: 1; }
+.ls-t1-row button {
+  background: #2b2b2e; color: #fff; border: 1px solid #555; border-radius: 3px;
+  width: 30px; height: 30px; font-size: 15px; cursor: pointer;
+}
+.ls-audio { width: 100%; margin: 6px 0; }
+.ls-transcript {
+  background: #262628; border-inline-start: 3px solid #33b5e5;
+  padding: 8px 10px; margin: 6px 0; font-size: 13.5px; color: #e8e8e8;
+}
+.ls-intro-title { font-size: 22px; color: #f7c948; margin: 0 0 8px; }
+
+/* Contextual "pin this evidence" button inside the shell's apps. */
+.ls-pin-btn {
+  position: absolute; z-index: 45; left: 50%; bottom: 14px; transform: translateX(-50%);
+  background: #0a5a7a; color: #fff; border: 1px solid #33b5e5; border-radius: 20px;
+  padding: 8px 16px; font-size: 13.5px; cursor: pointer; font-family: inherit;
+  box-shadow: 0 2px 8px rgba(0,0,0,.5); white-space: nowrap;
+}
+.ls-pin-btn.pinned { background: #1d5c2e; border-color: #4caf50; }
+
+/* Story links inside Gmail bodies. */
+.ls-link {
+  background: none; border: none; padding: 0; color: #33b5e5; cursor: pointer;
+  font: inherit; text-decoration: underline; direction: ltr; unicode-bidi: embed;
+}
+
+/* Caption + neutral note under a Gallery photo. */
+.gallery-caption {
+  background: #111; color: #eee; padding: 8px 12px; font-size: 13px;
+  line-height: 1.5; direction: rtl; text-align: right; border-top: 1px solid #333;
+}
+.gallery-caption b { display: block; font-size: 13.5px; }
+.gallery-caption span { color: #bbb; font-size: 12.5px; }
+
+/* Real <video> player replacing the simulated ICS movie player for the story clip. */
+.icm-real-frame { flex: 1; display: flex; flex-direction: column; background: #000; min-height: 0; }
+.icm-real-frame video { width: 100%; flex: 1; min-height: 0; background: #000; }
+.icm-temp {
+  color: #ffe082; background: #3a2f00; font-size: 12px; padding: 6px 10px;
+  margin: 0; direction: rtl; text-align: right;
+}
+
+/* In-game websites (rendered from story.json) — 2012 Egyptian web look. */
+.ls-web { direction: rtl; text-align: right; }
+.ls-web-masthead { padding: 10px 12px 8px; margin-bottom: 10px; border-radius: 3px; }
+.ls-web-site-news .ls-web-masthead { background: #8f1d21; color: #fff; }
+.ls-web-site-company .ls-web-masthead { background: #1f3a5f; color: #fff; }
+.ls-web-site-search .ls-web-masthead { background: #2d6a4f; color: #fff; }
+.ls-web-masthead-name { font-size: 22px; font-weight: bold; line-height: 1.3; }
+.ls-web-masthead-tag { font-size: 11.5px; opacity: .85; margin-top: 1px; }
+.ls-web-nav { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 5px; }
+.ls-web-nav a {
+  color: #fff; background: rgba(255,255,255,.18); padding: 3px 9px;
+  border-radius: 3px; font-size: 12px; text-decoration: none;
+}
+.ls-web-dateline { color: #777; font-size: 12px; margin: 2px 0 8px; }
+.ls-web-kicker { color: #a61e22; font-size: 12px; font-weight: bold; }
+.ls-web-title { font-size: 18px; line-height: 1.4; margin: 2px 0 4px; color: #111; }
+.ls-web-byline { color: #777; font-size: 12px; margin: 0 0 6px; }
+.ls-web p { line-height: 1.7; font-size: 14px; margin: 6px 0; color: #222; }
+.ls-web hr { border: none; border-top: 1px solid #ddd; margin: 8px 0; }
+.ls-web-related {
+  border: 1px solid #ddd; background: #f7f7f7;
+  padding: 8px 10px; margin: 12px 0;
+}
+.ls-web-related > b { display: block; font-size: 13px; margin-bottom: 4px; color: #333; }
+.ls-web .web-result { padding: 5px 0; border-top: 1px solid #eee; }
+.ls-web .web-result:first-child { border-top: none; }
+.ls-web .web-result a { color: #1a5fb4; text-decoration: none; }
+.ls-web .web-result a strong { font-size: 14px; line-height: 1.5; }
+.ls-web .web-result small {
+  display: block; color: #888; font-size: 11px;
+  direction: ltr; text-align: left; unicode-bidi: embed;
+}
+.ls-web .web-result p { color: #555; font-size: 12.5px; margin: 2px 0 0; }
+.ls-web-lead { padding-bottom: 8px; border-bottom: 1px solid #ccc; margin-bottom: 6px; }
+.ls-web-lead a strong { font-size: 17px; line-height: 1.45; color: #111; }
+.ls-web-lead p { color: #444; font-size: 13.5px; }
+.ls-web-lead small { color: #888; font-size: 12px; }
+.ls-web-footer {
+  color: #999; font-size: 11.5px; text-align: center;
+  margin-top: 14px; padding-top: 8px; border-top: 1px solid #ddd;
+}
+.ls-web-searchbox { display: flex; gap: 6px; margin: 10px 0; }
+.ls-web-searchbox input {
+  flex: 1; min-width: 0; padding: 8px 10px; border: 1px solid #bbb;
+  border-radius: 3px; font: inherit; font-size: 14px; background: #fff; color: #222;
+}
+.ls-web-searchbox button {
+  background: #2d6a4f; color: #fff; border: none; padding: 8px 14px;
+  border-radius: 3px; font: inherit; font-size: 14px; cursor: pointer;
+}
