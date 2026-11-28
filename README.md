@@ -1,70 +1,29 @@
-# آخر ظهور — Last Seen
+# آخر ظهور — The Last Seen
 
-A phone investigation game on Android 4.0.4 (Galaxy Nexus, in the browser).
+A phone investigation game. Cairo, December 2017.
 
-**Story:** Cairo, December 2012. Bilal, 24, a night-shift taxi driver, wakes up
-on Saturday 15 December with a head wound and no memory of the last three
-days. His phone remembers everything he forgot: a hit-and-run video, a voice
-memo, a threat, and a call log that does not add up. Search the phone — SMS,
-Google Talk, Gmail, photos, calls, calendar, websites — find out who was
-driving, why Bilal was attacked, and what to do with the video.
+Bilal, a 24-year-old night-shift taxi driver, wakes up on Saturday 16 December 2017 with a head injury and no memory of the last three days. His phone remembers everything: a hit-and-run video, a voice memo, a threat, and a call log that does not add up.
 
-**4 chapters · 9-piece evidence pack · 3 endings.** The yellow sticky note on
-the home screen holds the current goal; tap it for the notebook (objectives,
-hints, evidence pack, deductions, recordings).
+Search his SMS, Hangouts chats, mail, photos, calls and browser history to find out who was driving — and what to do with the video.
 
-## Run it
+## How to play
 
-`file://` will **NOT** work: the story is loaded at runtime from
-`story/story.json`, and browsers block that from a bare file. Serve the folder:
+Open `index.html` over HTTP (a local server or any static host — `file://` does not work because the story is loaded at runtime). The phone boots straight into Bilal's Nexus 6P. There is no lock code: the game starts on the home screen.
 
-```sh
-cd the-last-seen-game        # the extracted folder
-python3 -m http.server 8000
-# open http://localhost:8000/
-```
+- The yellow Keep note on the home screen always shows your current goal.
+- Pin anything that looks like evidence with the 📌 button (top right). Nine items belong in the evidence pack.
+- Answer the notebook's questions (D1, T1, D2) to open the next chapter. There are four chapters and three endings.
+- Progress is saved in your browser (localStorage key `last-seen-game-v2`). The reset button in the page header starts over.
 
-No build step, no accounts, no network at runtime — the only fetch is
-`./story/story.json`. Progress is saved in the browser (localStorage key
-`last-seen-game-v1`); the header reset button clears it.
+## What is in this build
 
-## How it is built
+- **Shell:** Android 7.1.2 Nougat on a Nexus 6P, from [Android Time Machine](https://github.com/szabolevi98/android-time-machine) by szabolevi98, AGPL-3.0-only. See `LICENSE` and `THIRD_PARTY_NOTICES.md`.
+- **Story:** fully decoupled in `story/story.json` (schema `android-investigation-story/1`) — edit the story without touching the shell. Photos, audio and the stand-in video live in `story/assets/`.
+- **Era:** December 2017 (the story was moved from December 2012 to match the Nougat phone; dates, carrier and news filler were updated, the plot was not).
+- **Apps:** only the apps the story uses are on the home screen and in the drawer — Messenger (SMS), Hangouts, Gmail, People, Phone, Photos, Calendar, Chrome, Keep, Clock and Settings. Everything else is removed or hidden.
+- **Talk → Hangouts:** the story's chat conversations were written for Google Talk; Talk was dead by 2017, so they run in Hangouts, its successor — same conversations, same senders and times, re-dated to 2017.
+- **Audio:** Bilal's voice memo and Hamdy's threatening voicemail are real recordings. The hit-and-run video is a Ken Burns stand-in clip (`story/assets/video/video_hit_run.mp4`, `placeholder: true`) and can be swapped for a real clip later.
 
-- **Shell:** Android Time Machine, Android 4.0.4 (Ice Cream Sandwich) on the
-  Galaxy Nexus, by Levente Szabó (AGPL-3.0-only) — see `LICENSE` and
-  `THIRD_PARTY_NOTICES.md`. The shell is unmodified except for small,
-  clearly-marked `LAST-SEEN` patches (story data injection, real photo/video/
-  audio rendering, Talk group chats, story websites, Gmail links).
-- **Story:** everything — characters, messages, mails, photos, sites, clues,
-  deductions, endings, scripted events — lives in `story/story.json`
-  (schema `android-investigation-story/1`). Edit it and reload; no rebuild.
-- **Engine:** `last-seen.js` (events E1–E8, evidence pinning, chapters,
-  deductions D1/T1/D2, endings, notebook, recordings) + `last-seen.css`.
-  `story-loader.js` loads the story before the shell boots.
+## License
 
-## Media status
-
-- **Audio — REAL:** the two recordings are the real ElevenLabs recordings,
-  wired at their canonical paths and no longer placeholders:
-  - `story/assets/audio/memo_after_accident.mp3` — Bilal's memo (19.4 s),
-    ElevenLabs voice "Fekry - Egyptian Arabic" as Bilal.
-  - `story/assets/audio/voicemail_threat.mp3` — Hamdy's voicemail (10.1 s),
-    ElevenLabs voice "Gamal - Authoritative and Resonant" as Hamdy,
-    phone-call filtered (highpass 300 Hz + lowpass 3400 Hz + compressor +
-    limiter). Both have `placeholder: false` in `story/story.json`, so no
-    "temporary recording" badge shows in-game.
-- **Video — TEMPORARY (the only stand-in left):**
-
-| File | Status | Swap with |
-|---|---|---|
-| `story/assets/video/video_hit_run.mp4` | TEMPORARY stand-in: slow Ken Burns zoom on a night-street still (~28 s, 1280×720). No real footage. | The real Flow clip (same path, same filename). Also replace `story/assets/photos/video_poster.jpg` with a frame from it. Then set `videos[0].placeholder` to `false` in `story/story.json`. |
-
-No code change is needed for the swap — same path, same filename.
-
-## Notes for the player
-
-- The phone starts **unlocked** on the home screen — Bilal owns the phone.
-- Everything in-world is Egyptian Arabic; the Android chrome is English.
-- All names, numbers and the plate (`م ر ك 5182`) are fictional.
-- The game never declares Bilal innocent or guilty before the endings;
-  accusing himself stays possible in the final decision.
+The shell is AGPL-3.0-only (see `LICENSE`). A modified version used over a network must offer its source — this repository is that source.

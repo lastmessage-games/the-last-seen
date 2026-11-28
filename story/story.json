@@ -1,1725 +1,1725 @@
 {
-  "schema": "android-investigation-story/1",
-  "meta": {
-    "title": "آخر ظهور",
-    "titleEn": "Last Seen",
-    "era": "القاهرة، ديسمبر 2012",
-    "gameDay": "2012-12-15",
-    "player": "bilal",
-    "intro": "السبت 15 ديسمبر 2012. بتصحى في بيتك في فيصل بجرح في راسك، ومش فاكر آخر 3 أيام. موبايلك جنبك — وموبايلك فاكر كل حاجة إنت ناسيها.",
-    "plate": "م ر ك 5182",
-    "amounts": {
-      "debt": 15000,
-      "extortionClaim": 50000,
-      "jaberLoan": 3000,
-      "jaberRepaid": 1500
-    }
+ "schema": "android-investigation-story/1",
+ "meta": {
+  "title": "آخر ظهور",
+  "titleEn": "Last Seen",
+  "era": "القاهرة، ديسمبر 2017",
+  "gameDay": "2017-12-16",
+  "player": "bilal",
+  "intro": "السبت 16 ديسمبر 2017. بتصحى في بيتك في فيصل بجرح في راسك، ومش فاكر آخر 3 أيام. موبايلك جنبك — وموبايلك فاكر كل حاجة إنت ناسيها.",
+  "plate": "م ر ك 5182",
+  "amounts": {
+   "debt": 15000,
+   "extortionClaim": 50000,
+   "jaberLoan": 3000,
+   "jaberRepaid": 1500
+  }
+ },
+ "lock": null,
+ "characters": [
+  {
+   "id": "bilal",
+   "name": "بلال",
+   "role": "player",
+   "age": 24,
+   "avatar": "profile_bilal.jpg",
+   "desc": "شاب مصري، جسم متوسط، شعر أسود قصير، حليق، ملامح مرهقة، جاكيت جلد بني قديم فوق قميص. سواق تاكسي وردية ليلية."
   },
-  "lock": null,
-  "characters": [
-    {
-      "id": "bilal",
-      "name": "بلال",
-      "role": "player",
-      "age": 24,
-      "avatar": "profile_bilal.jpg",
-      "desc": "شاب مصري، جسم متوسط، شعر أسود قصير، حليق، ملامح مرهقة، جاكيت جلد بني قديم فوق قميص. سواق تاكسي وردية ليلية."
-    },
-    {
-      "id": "fatma",
-      "name": "فاطمة",
-      "role": "mother",
-      "age": 52,
-      "avatar": "profile_fatma.jpg",
-      "desc": "ست مصرية، حجاب بيج، ملامح طيبة، نظارة قراءة، عاملة نظافة في مدرسة."
-    },
-    {
-      "id": "hamdy",
-      "name": "حمدي",
-      "role": "suspect",
-      "age": 26,
-      "avatar": "profile_hamdy.jpg",
-      "desc": "شاب مصري، جسم ممتلئ شوية، شعر أسود قصير، شنب خفيف، جاكيت رياضي غامق. بيسوق تاكسي، وبيشتغل أحيانا سواق خاص عند فؤاد زكي."
-    },
-    {
-      "id": "sayed",
-      "name": "سيد عبد الله",
-      "role": "victim",
-      "age": 47,
-      "avatar": "profile_sayed.jpg",
-      "desc": "راجل مصري، جسم تقيل، شنب سميك فيه شيب، قميص كاروهات أو جلابية، صاحب محل قطع غيار جنب الموقف. سلّف حمدي 15 ألف جنيه."
-    },
-    {
-      "id": "fouad",
-      "name": "فؤاد زكي",
-      "role": "carOwner",
-      "age": 55,
-      "avatar": null,
-      "desc": "راجل مصري، شعر رمادي، بدلة غامقة، صاحب «شركة زكي للمقاولات» في الدقي، وصاحب الكورولا السودا."
-    },
-    {
-      "id": "jaber",
-      "name": "جابر",
-      "role": "witness",
-      "age": 41,
-      "avatar": "profile_jaber.jpg",
-      "desc": "راجل مصري، رفيع، شعر قصير فيه شيب، لابس كاب، سواق تاكسي قديم في الموقف."
-    },
-    {
-      "id": "ehab",
-      "name": "إيهاب منصور",
-      "role": "lawyer",
-      "age": null,
-      "avatar": null,
-      "desc": "محامي الشركة — إيميل بس، ملهوش صورة ولا ظهور."
-    },
-    {
-      "id": "saeed",
-      "name": "سعيد",
-      "role": "filler",
-      "age": 30,
-      "avatar": null,
-      "desc": "شاب مصري، شعر قصير، تيشيرت — سواق زميل."
-    }
-  ],
-  "contacts": [
-    {
-      "id": 1,
-      "name": "حمدي",
-      "phone": "0111 555 0278",
-      "photo": "profile_hamdy.jpg",
-      "talk": true
-    },
-    {
-      "id": 2,
-      "name": "جابر",
-      "phone": "0122 555 0193",
-      "photo": "profile_jaber.jpg",
-      "talk": true
-    },
-    {
-      "id": 3,
-      "name": "سعيد",
-      "phone": "0100 555 0671",
-      "talk": true
-    },
-    {
-      "id": 4,
-      "name": "سيد عبد الله",
-      "phone": "0100 555 0441",
-      "photo": "profile_sayed.jpg",
-      "talk": false
-    },
-    {
-      "id": 5,
-      "name": "فاطمة",
-      "phone": "0115 555 0826",
-      "photo": "profile_fatma.jpg",
-      "talk": false,
-      "favorite": true
-    },
-    {
-      "id": 6,
-      "name": "بلال",
-      "phone": "0100 555 0134",
-      "photo": "profile_bilal.jpg",
-      "talk": false
-    },
-    {
-      "id": 7,
-      "name": "شركة زكي للمقاولات",
-      "phone": "02 3345 6789",
-      "email": "info@zaki-contracting.example",
-      "company": "شركة زكي للمقاولات",
-      "talk": false
-    },
-    {
-      "id": 8,
-      "name": "قسم شرطة بولاق الدكرور",
-      "phone": "02 3381 0000",
-      "talk": false
-    }
-  ],
-  "contactGroups": [
-    {
-      "id": "friends",
-      "name": "Friends",
-      "members": [
-        1,
-        2,
-        3
-      ]
-    },
-    {
-      "id": "family",
-      "name": "Family",
-      "members": [
-        5,
-        6
-      ]
-    }
-  ],
-  "callHistory": [
-    {
-      "number": "0100 555 0671",
-      "time": 1354120200000,
-      "duration": 200,
-      "connected": true,
-      "type": "outgoing"
-    },
-    {
-      "number": "0122 555 0193",
-      "time": 1354539600000,
-      "duration": 105,
-      "connected": true,
-      "type": "incoming"
-    },
-    {
-      "number": "0115 555 0826",
-      "time": 1355076600000,
-      "duration": 95,
-      "connected": true,
-      "type": "incoming"
-    },
-    {
-      "number": "0100 555 0441",
-      "time": 1355228400000,
-      "duration": 125,
-      "connected": true,
-      "type": "incoming"
-    },
-    {
-      "number": "0115 555 0826",
-      "time": 1355333400000,
-      "duration": 70,
-      "connected": true,
-      "type": "outgoing"
-    },
-    {
-      "number": "02 3345 6789",
-      "time": 1355404800000,
-      "duration": 252,
-      "connected": true,
-      "type": "outgoing"
-    },
-    {
-      "number": "0111 555 0278",
-      "time": 1355427900000,
-      "duration": 38,
-      "connected": true,
-      "type": "incoming"
-    },
-    {
-      "number": "0111 555 0278",
-      "time": 1355475600000,
-      "duration": 0,
-      "connected": false,
-      "type": "missed"
-    },
-    {
-      "number": "02 3381 0000",
-      "time": 1355486400000,
-      "duration": 0,
-      "connected": false,
-      "type": "missed"
-    },
-    {
-      "number": "0115 555 0826",
-      "time": 1355506500000,
-      "duration": 0,
-      "connected": false,
-      "type": "missed"
-    }
-  ],
-  "messages": [
-    {
-      "id": 1,
-      "contact": 5,
-      "body": "هات عيش وانت جاي من الوردية",
-      "mine": false,
-      "timestamp": 1353578400000,
-      "read": true
-    },
-    {
-      "id": 2,
-      "contact": 5,
-      "body": "حاضر يا أمي",
-      "mine": true,
-      "timestamp": 1353578700000,
-      "read": true
-    },
-    {
-      "id": 3,
-      "contact": 5,
-      "body": "صحيت؟ كلت؟",
-      "mine": false,
-      "timestamp": 1355506200000,
-      "read": false
-    },
-    {
-      "id": 4,
-      "contact": 5,
-      "body": "إنت كنت سكران ليلة الخميس؟ لقيت ريحتك غريبة",
-      "mine": false,
-      "timestamp": 1355506320000,
-      "read": false
-    },
-    {
-      "id": 5,
-      "contact": 4,
-      "body": "قطع الغيار اللي طلبتها وصلت، تعالى خدها",
-      "mine": false,
-      "timestamp": 1353578400000,
-      "read": true
-    },
-    {
-      "id": 6,
-      "contact": 4,
-      "body": "هعدي عليك بكره",
-      "mine": true,
-      "timestamp": 1353579000000,
-      "read": true
-    },
-    {
-      "id": 7,
-      "contact": 4,
-      "body": "يا بلال إنت صاحبه، قول لحمدي الفلوس الـ15 ألف بقالها 3 شهور، ولو مجتش لحد آخر الأسبوع هروح القسم",
-      "mine": false,
-      "timestamp": 1355315400000,
-      "read": true
-    },
-    {
-      "id": 8,
-      "contact": 1,
-      "body": "ماتش الأهلي النهارده، هتتفرج؟",
-      "mine": false,
-      "timestamp": 1355076000000,
-      "read": true
-    },
-    {
-      "id": 9,
-      "contact": 1,
-      "body": "أنا في الوردية، هسمعه في الراديو",
-      "mine": true,
-      "timestamp": 1355076300000,
-      "read": true
-    },
-    {
-      "id": 10,
-      "contact": 1,
-      "body": "امسح الفيديو يا بلال وإلا هتندم",
-      "mine": false,
-      "timestamp": 1355427000000,
-      "read": false
-    },
-    {
-      "id": 11,
-      "contact": 2,
-      "body": "بعتلك الـ3000 يا بلال، خدهم ومتشغلش بالك",
-      "mine": false,
-      "timestamp": 1351936800000,
-      "read": true
-    },
-    {
-      "id": 12,
-      "contact": 2,
-      "body": "بعتلك 1500 يا جابر، الباقي أول الشهر الجاي",
-      "mine": true,
-      "timestamp": 1354356000000,
-      "read": true
-    },
-    {
-      "id": 13,
-      "contact": 3,
-      "body": "ماتش الأهلي النهارده؟",
-      "mine": false,
-      "timestamp": 1354035600000,
-      "read": true
-    },
-    {
-      "id": 14,
-      "contact": 3,
-      "body": "هشوفه لو خلصت الوردية بدري",
-      "mine": true,
-      "timestamp": 1354035900000,
-      "read": true
-    }
-  ],
-  "talkChats": [
-    {
-      "contact": 1,
-      "body": "البيه عايزني أسوقه الليلة",
-      "mine": false,
-      "time": "2012-12-10T21:00"
-    },
-    {
-      "contact": 1,
-      "body": "خلصت مع البيه، راجع بالعربية للجراج",
-      "mine": false,
-      "time": "2012-12-12T23:15"
-    },
-    {
-      "contact": 1,
-      "body": "أنا شفت حادثة امبارح وصورتها",
-      "mine": true,
-      "time": "2012-12-13T09:15"
-    },
-    {
-      "contact": 1,
-      "body": "حادثة إيه؟ وصورت إيه بالظبط؟",
-      "mine": false,
-      "time": "2012-12-13T09:20"
-    },
-    {
-      "contact": 2,
-      "body": "هتيجي القهوة بعد الوردية؟",
-      "mine": false,
-      "time": "2012-12-05T20:00"
-    },
-    {
-      "contact": 2,
-      "body": "لو خلصت بدري هعدي",
-      "mine": true,
-      "time": "2012-12-05T20:05"
-    },
-    {
-      "contact": 3,
-      "body": "الإكصدام اتخبط إمتى؟",
-      "mine": false,
-      "time": "2012-11-27T19:30"
-    },
-    {
-      "contact": 3,
-      "body": "من أواخر نوفمبر، خبطة في الموقف",
-      "mine": true,
-      "time": "2012-11-27T19:35"
-    },
-    {
-      "contact": 3,
-      "body": "ماتش الأهلي والزمالك النهارده، مين هيكسب؟",
-      "mine": false,
-      "time": "2012-11-29T19:00"
-    },
-    {
-      "contact": 3,
-      "body": "الأهلي طبعا",
-      "mine": true,
-      "time": "2012-11-29T19:05"
-    },
-    {
-      "contact": 9,
-      "body": "مين وردية الليلة؟",
-      "mine": false,
-      "fromName": "سعيد",
-      "time": "2012-12-08T20:00"
-    },
-    {
-      "contact": 9,
-      "body": "أنا خلصت، بلال الليلة عليه",
-      "mine": false,
-      "fromName": "جابر",
-      "time": "2012-12-08T20:05"
-    },
-    {
-      "contact": 9,
-      "body": "ماتش الأهلي النهارده، حد هيتفرج؟",
-      "mine": false,
-      "fromName": "سعيد",
-      "time": "2012-12-10T19:00"
-    },
-    {
-      "contact": 9,
-      "body": "حمدي بيشتغل عند البيه كتير اليومين دول، كل يوم بياخد العربية",
-      "mine": false,
-      "fromName": "جابر",
-      "time": "2012-12-10T19:10"
-    }
-  ],
-  "talkGroups": {
-    "9": [
-      "1",
-      "2",
-      "3"
-    ]
+  {
+   "id": "fatma",
+   "name": "فاطمة",
+   "role": "mother",
+   "age": 52,
+   "avatar": "profile_fatma.jpg",
+   "desc": "ست مصرية، حجاب بيج، ملامح طيبة، نظارة قراءة، عاملة نظافة في مدرسة."
   },
-  "talkGroupNames": {
-    "9": "سواقين الموقف"
+  {
+   "id": "hamdy",
+   "name": "حمدي",
+   "role": "suspect",
+   "age": 26,
+   "avatar": "profile_hamdy.jpg",
+   "desc": "شاب مصري، جسم ممتلئ شوية، شعر أسود قصير، شنب خفيف، جاكيت رياضي غامق. بيسوق تاكسي، وبيشتغل أحيانا سواق خاص عند فؤاد زكي."
   },
-  "gmail": [
-    {
-      "id": "mail_company",
-      "from": "شركة زكي للمقاولات",
-      "address": "info@zaki-contracting.example",
-      "subject": "تم تحويل بلاغك للشؤون القانونية",
-      "body": "السيد بلال،\n\nتم استلام بلاغك عن الحادثة التي شاهدتها، وتم تحويله إلى الشؤون القانونية.\n\nللاطلاع على أسطول الشركة:\nzaki-contracting.example/fleet\n\nشركة زكي للمقاولات",
-      "label": "Inbox",
-      "important": true,
-      "personal": "only",
-      "created": 1355409000000,
-      "read": false,
-      "starred": false
-    },
-    {
-      "id": "mail_lawyer",
-      "from": "إيهاب منصور — مكتب المحاماة",
-      "address": "ehab.mansour@zaki-law.example",
-      "subject": "إنذار: احذف الفيديو أو قضية ابتزاز",
-      "body": "السيد بلال،\n\nموكلي شركة زكي للمقاولات يطالبك بحذف الفيديو الذي تزعم أنه يوثق حادثة، والتوقف عن ابتزاز موكلي بمبلغ 50,000 جنيه.\n\nإن لم يتم الحذف خلال 48 ساعة، سنرفع ضدك قضية ابتزاز.\n\nاقرأ الخبر هنا:\ncairo-news.example/extortion\n\nإيهاب منصور، محامي الشركة",
-      "label": "Inbox",
-      "important": true,
-      "personal": "only",
-      "created": 1355472000000,
-      "read": false,
-      "starred": false
-    },
-    {
-      "id": "mail_bill",
-      "from": "خدمة عملاء المحمول",
-      "address": "care@mobile.example",
-      "subject": "فاتورة شهر ديسمبر",
-      "body": "فاتورة شهر ديسمبر: 85 جنيه.\nآخر موعد للسداد: 25 ديسمبر 2012.",
-      "label": "Inbox",
-      "important": false,
-      "personal": "only",
-      "created": 1354788000000,
-      "read": true,
-      "starred": false
-    },
-    {
-      "id": "mail_ad",
-      "from": "عروض وتخفيضات",
-      "address": "offers@deals.example",
-      "subject": "عروض نهاية السنة",
-      "body": "خصومات نهاية السنة على كل حاجة. العرض ساري لحد آخر ديسمبر.",
-      "label": "Inbox",
-      "important": false,
-      "personal": "only",
-      "created": 1354874400000,
-      "read": true,
-      "starred": false
-    },
-    {
-      "id": "mail_booking",
-      "from": "حجز تذاكر",
-      "address": "booking@tickets.example",
-      "subject": "تأكيد حجزك",
-      "body": "تم تأكيد حجزك. احتفظ برقم الحجز معك أثناء السفر.",
-      "label": "Inbox",
-      "important": false,
-      "personal": "only",
-      "created": 1353578400000,
-      "read": true,
-      "starred": false
-    }
-  ],
-  "photos": [
-    {
-      "id": "wound_photo",
-      "file": "wound_photo.jpg",
-      "caption": "جرح في راسي، فاطمة صورتني في المراية",
-      "note": "الراس متلفة بضمادة فوق العين الشمال",
-      "date": "2012-12-14",
-      "created": 1355479200000,
-      "album": "camera",
-      "evidence": true
-    },
-    {
-      "id": "street_morning",
-      "file": "street_morning.jpg",
-      "caption": "شارع فيصل الصبح",
-      "note": "آثار فرامل باينة على الأسفلت",
-      "date": "2012-12-13",
-      "created": 1355385600000,
-      "album": "camera",
-      "evidence": true
-    },
-    {
-      "id": "argument_stand",
-      "file": "argument_stand.jpg",
-      "caption": "سيد بيزعق لحمدي في الموقف",
-      "note": "سيد واقف قدام حمدي وبيشاور بإيده",
-      "date": "2012-12-11",
-      "created": 1355241600000,
-      "album": "camera",
-      "evidence": true
-    },
-    {
-      "id": "hamdy_car",
-      "file": "hamdy_car.jpg",
-      "caption": "حمدي ساند على الكورولا السودا في الموقف",
-      "note": "النمرة باينة على العربية: م ر ك 5182",
-      "date": "2012-12-07",
-      "created": 1354874400000,
-      "album": "camera",
-      "evidence": true
-    },
-    {
-      "id": "bilal_taxi",
-      "file": "bilal_taxi.jpg",
-      "caption": "التاكسي بتاعي في الموقف",
-      "note": "الإكصدام الأمامي مخبوط",
-      "date": "2012-11-28",
-      "created": 1354120200000,
-      "album": "camera",
-      "evidence": true
-    },
-    {
-      "id": "victim_shop",
-      "file": "victim_shop.jpg",
-      "caption": "واجهة محل قطع الغيار",
-      "note": "اليافطة مكتوب عليها: قطع غيار سيد عبد الله",
-      "date": "2012-12-05",
-      "created": 1354730400000,
-      "album": "camera",
-      "evidence": true
-    },
-    {
-      "id": "stand_morning",
-      "file": "stand_morning.jpg",
-      "caption": "الموقف الصبح، التاكسيات واقفة",
-      "date": "2012-12-08",
-      "created": 1354989600000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "nile_corniche",
-      "file": "nile_corniche.jpg",
-      "caption": "الكورنيش بالليل من التاكسي",
-      "date": "2012-12-09",
-      "created": 1355076600000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "food_koshary",
-      "file": "food_koshary.jpg",
-      "caption": "طبق كشري",
-      "date": "2012-12-06",
-      "created": 1354788000000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "mother_kitchen",
-      "file": "mother_kitchen.jpg",
-      "caption": "أمي في المطبخ",
-      "date": "2012-12-10",
-      "created": 1355166000000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "football_tv",
-      "file": "football_tv.jpg",
-      "caption": "الماتش على التليفزيون",
-      "date": "2012-11-29",
-      "created": 1354212000000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "friends_cafe",
-      "file": "friends_cafe.jpg",
-      "caption": "أنا وصحابي السواقين على القهوة",
-      "date": "2012-12-08",
-      "created": 1354989600000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "cairo_traffic",
-      "file": "cairo_traffic.jpg",
-      "caption": "زحمة من شباك التاكسي",
-      "date": "2012-12-11",
-      "created": 1355228400000,
-      "album": "camera",
-      "evidence": false
-    },
-    {
-      "id": "profile_bilal",
-      "file": "profile_bilal.jpg",
-      "caption": "بلال",
-      "date": "2012-11-22",
-      "created": 1353578400000,
-      "album": "profiles",
-      "evidence": false
-    },
-    {
-      "id": "profile_hamdy",
-      "file": "profile_hamdy.jpg",
-      "caption": "حمدي",
-      "date": "2012-11-22",
-      "created": 1353578400000,
-      "album": "profiles",
-      "evidence": false
-    },
-    {
-      "id": "profile_jaber",
-      "file": "profile_jaber.jpg",
-      "caption": "جابر",
-      "date": "2012-11-22",
-      "created": 1353578400000,
-      "album": "profiles",
-      "evidence": false
-    },
-    {
-      "id": "profile_sayed",
-      "file": "profile_sayed.jpg",
-      "caption": "سيد عبد الله",
-      "date": "2012-11-22",
-      "created": 1353578400000,
-      "album": "profiles",
-      "evidence": false
-    },
-    {
-      "id": "profile_fatma",
-      "file": "profile_fatma.jpg",
-      "caption": "فاطمة",
-      "date": "2012-11-22",
-      "created": 1353578400000,
-      "album": "profiles",
-      "evidence": false
-    }
-  ],
-  "videos": [
-    {
-      "id": "hit_run",
-      "name": "فيديو الحادثة",
-      "file": "story/assets/video/video_hit_run.mp4",
-      "poster": "story/assets/photos/video_poster.jpg",
-      "duration": 28,
-      "date": "2012-12-12T23:40",
-      "created": 1355348400000,
-      "caption": "عربية سودا خبطت راجل وكملت",
-      "note": "متصور من التاكسي، الأربعاء 12 ديسمبر 23:40",
-      "placeholder": true
-    }
-  ],
-  "audios": [
-    {
-      "id": "memo",
-      "file": "story/assets/audio/memo_after_accident.mp3",
-      "duration": 25,
-      "date": "2012-12-12T23:47",
-      "created": 1355348820000,
-      "title": "ميمو بعد الحادثة",
-      "placeholder": false,
-      "transcript": "أنا بلال... الساعة 11 و40 بالليل... عربية سودا، النمرة م ر ك 5182... خبطت راجل في شارع فيصل وكملت... الراجل واقع في الشارع... أنا واقف بتفرج، مش عارف أعمل إيه."
-    },
-    {
-      "id": "voicemail",
-      "file": "story/assets/audio/voicemail_threat.mp3",
-      "duration": 15,
-      "date": "2012-12-14T11:00",
-      "created": 1355475600000,
-      "title": "بريد صوتي من حمدي",
-      "placeholder": false,
-      "transcript": "يا بلال... أنا قلتلك امسح الفيديو. لسه مستني... لو الفيديو ده طلع لحد، هتندم. امسحه وخلّص."
-    }
-  ],
-  "events": [
-    {
-      "id": 1,
-      "date": "2012-12-12",
-      "title": "وردية ليلية 8م–6ص",
-      "time": "20:00",
-      "description": "وردية ليلية من 8 مساء لـ6 الصبح"
-    },
-    {
-      "id": 2,
-      "date": "2012-12-13",
-      "title": "وردية ليلية 8م–6ص",
-      "time": "20:00",
-      "description": "وردية ليلية من 8 مساء لـ6 الصبح"
-    },
-    {
-      "id": 3,
-      "date": "2012-11-30",
-      "title": "فكّر حمدي بفلوس سيد — 15 ألف",
-      "time": "09:00",
-      "description": "التذكير اتحط يوم الثلاثاء 27 نوفمبر"
-    },
-    {
-      "id": 4,
-      "date": "2012-12-15",
-      "title": "قسط التاكسي",
-      "time": "12:00",
-      "description": "قسط التاكسي الشهري"
-    },
-    {
-      "id": 5,
-      "date": "2012-12-05",
-      "title": "عيد ميلاد فاطمة",
-      "time": "19:00",
-      "description": "عيد ميلاد أمي"
-    },
-    {
-      "id": 6,
-      "date": "2012-11-29",
-      "title": "ماتش الأهلي والزمالك",
-      "time": "20:00",
-      "description": "الماتش على التليفزيون"
-    }
-  ],
-  "sites": [
-    {
-      "id": "news",
-      "name": "بوابة القاهرة الإخبارية",
-      "url": "cairo-news.example",
-      "discoveredVia": "mail_lawyer",
-      "pages": [
-        {
-          "id": "news_traffic",
-          "url": "cairo-news.example/traffic",
-          "title": "زحام مروري على كوبري 6 أكتوبر ومحور 26 يوليو مساء اليوم",
-          "section": "أخبار مصر",
-          "author": "قسم الأخبار",
-          "date": "2012-12-14T19:00",
-          "body": "القاهرة — شهد كوبري 6 أكتوبر ومحور 26 يوليو زحاما مروريا شديدا مساء اليوم، مع خروج الأهالي للتنزه والتسوق في ليلة الجمعة.\n\nونصحت إدارة المرور السائقين باستخدام الطرق البديلة عبر كوبري الجامعة ومحور صفط اللبن، وتوقعت انفراج الحركة بعد العاشرة مساء. ولم تسجل غرفة العمليات أي حوادث جسيمة على المحورين حتى الآن.",
-          "links": [
-            {
-              "text": "طقس اليوم: موجة برد وأمطار متوقعة",
-              "url": "cairo-news.example/weather"
-            }
-          ]
-        },
-        {
-          "id": "news_hospital",
-          "url": "cairo-news.example/hospital",
-          "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
-          "date": "2012-12-14T18:00",
-          "body": "القاهرة — أفاد مصدر طبي أن المصاب في حادث فيصل يرقد بمستشفى القصر العيني، وحالته مستقرة. وكانت سيارة قد صدمت المصاب مساء الأربعاء وفرت من المكان.",
-          "links": [
-            {
-              "text": "الخبر الأصلي: سائق تاكسي يبتز رجل أعمال",
-              "url": "cairo-news.example/extortion"
-            }
-          ],
-          "section": "حوادث",
-          "author": "قسم الحوادث"
-        },
-        {
-          "id": "news_extortion",
-          "url": "cairo-news.example/extortion",
-          "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
-          "date": "2012-12-14T12:00",
-          "body": "القاهرة — قال محامي شركة زكي للمقاولات إن سائق تاكسي يبتز موكله، ويطالبه بمبلغ 50,000 جنيه مقابل عدم نشر فيديو يزعم أنه يوثق حادثة. وأضاف المحامي أن الشركة ستتخذ الإجراءات القانونية. ولم يذكر الخبر اسم المصاب في الحادثة.",
-          "links": [
-            {
-              "text": "تحديث: حالة المصاب مستقرة",
-              "url": "cairo-news.example/hospital"
-            },
-            {
-              "text": "ابحث عن: حادث فيصل",
-              "url": "search:حادث فيصل"
-            }
-          ],
-          "section": "حوادث",
-          "author": "قسم الحوادث"
-        },
-        {
-          "id": "news_cinema",
-          "url": "cairo-news.example/cinema",
-          "title": "فيلم كوميدي جديد يتصدر إيرادات السينما في عطلة نهاية الأسبوع",
-          "section": "فن",
-          "author": "قسم الفن",
-          "date": "2012-12-13T18:00",
-          "body": "تصدر فيلم «ضحكة على الماشي» إيرادات دور العرض في القاهرة والجيزة خلال عطلة نهاية الأسبوع، متفوقا على باقي الأفلام المعروضة حاليا.\n\nوقال موزعون إن الإقبال على السينما يزيد عادة في إجازة نهاية الأسبوع، خصوصا مع برودة الطقس، بينما تواصل دور العرض عرض مجموعة من الأفلام الكوميدية والرومانسية.",
-          "links": []
-        },
-        {
-          "id": "news_weather",
-          "url": "cairo-news.example/weather",
-          "title": "موجة برد تضرب القاهرة والأمطار متوقعة نهاية الأسبوع",
-          "section": "أخبار مصر",
-          "author": "قسم الأخبار",
-          "date": "2012-12-13T08:00",
-          "body": "تتوقع هيئة الأرصاد موجة برد تضرب القاهرة الكبرى خلال الأيام المقبلة، مع انخفاض درجات الحرارة إلى 9 درجات ليلا و17 درجة نهارا.\n\nوأشارت الهيئة إلى احتمال سقوط أمطار خفيفة على السواحل الشمالية مساء الجمعة، بينما تبقى الأجواء باردة على الوجه البحري والقاهرة حتى مطلع الأسبوع المقبل.",
-          "links": [
-            {
-              "text": "زحام مروري على كوبري 6 أكتوبر مساء اليوم",
-              "url": "cairo-news.example/traffic"
-            }
-          ]
-        },
-        {
-          "id": "news_gold",
-          "url": "cairo-news.example/gold",
-          "title": "استقرار أسعار الذهب وعيار 21 يسجل نحو 300 جنيه",
-          "section": "اقتصاد",
-          "author": "قسم الاقتصاد",
-          "date": "2012-12-12T10:00",
-          "body": "استقرت أسعار الذهب في السوق المحلية اليوم، وسجل جرام الذهب عيار 21 نحو 300 جنيه، بينما سجل عيار 18 نحو 257 جنيها.\n\nوأرجع تجار الاستقرار إلى هدوء الطلب في محلات الصاغة، بينما استقر سعر الدولار قرب 6 جنيهات و10 قروش في البنوك.",
-          "links": []
-        },
-        {
-          "id": "news_theft",
-          "url": "cairo-news.example/theft",
-          "title": "سرقة محل قطع غيار في شارع السودان",
-          "date": "2012-12-11T09:00",
-          "body": "القاهرة — تعرض محل قطع غيار في شارع السودان للسرقة ليلة الثلاثاء، وسرق اللصوص بضاعة من المحل. والتحقيقات جارية، ولا علاقة للحادثة بحادث فيصل.",
-          "links": [],
-          "section": "حوادث",
-          "author": "قسم الحوادث"
-        },
-        {
-          "id": "news_ahly",
-          "url": "cairo-news.example/ahly",
-          "title": "الأهلي يطير إلى اليابان للمشاركة في كأس العالم للأندية",
-          "section": "رياضة",
-          "author": "قسم الرياضة",
-          "date": "2012-12-05T14:00",
-          "body": "غادرت بعثة النادي الأهلي القاهرة متجهة إلى اليابان للمشاركة في بطولة كأس العالم للأندية، التي تنطلق هذا الأسبوع.\n\nويخوض الأهلي مباراته الأولى يوم الأحد المقبل، وسط آمال جماهيره في تقديم عروض قوية أمام أبطال القارات.",
-          "links": []
-        }
-      ],
-      "tagline": "أخبار القاهرة ومصر على مدار الساعة"
-    },
-    {
-      "id": "company",
-      "name": "شركة زكي للمقاولات",
-      "url": "zaki-contracting.example",
-      "discoveredVia": "mail_company",
-      "pages": [
-        {
-          "id": "company_about",
-          "url": "zaki-contracting.example/about",
-          "title": "عن الشركة",
-          "date": "2012-01-01",
-          "body": "شركة زكي للمقاولات — شركة مقاولات في الدقي، صاحبها فؤاد زكي. الشركة عندها أسطول عربيات بيستخدمه موظفين وسواقين الشركة.",
-          "links": [
-            {
-              "text": "أسطول الشركة",
-              "url": "zaki-contracting.example/fleet"
-            },
-            {
-              "text": "مشاريعنا",
-              "url": "zaki-contracting.example/projects"
-            },
-            {
-              "text": "اتصل بنا",
-              "url": "zaki-contracting.example/contact"
-            }
-          ]
-        },
-        {
-          "id": "company_fleet",
-          "url": "zaki-contracting.example/fleet",
-          "title": "أسطول الشركة",
-          "date": "2012-01-01",
-          "body": "من عربيات أسطول الشركة: كورولا سودا موديل 2010، النمرة م ر ك 5182.",
-          "links": [
-            {
-              "text": "عن الشركة",
-              "url": "zaki-contracting.example/about"
-            },
-            {
-              "text": "مشاريعنا",
-              "url": "zaki-contracting.example/projects"
-            }
-          ]
-        },
-        {
-          "id": "company_projects",
-          "url": "zaki-contracting.example/projects",
-          "title": "مشاريعنا",
-          "section": null,
-          "author": null,
-          "date": "2012-01-01",
-          "body": "من مشاريع الشركة الحالية: برج سكني في مدينة 6 أكتوبر، ومول تجاري في الدقي، وأعمال صيانة وتطوير لعدد من المدارس في محافظة الجيزة.\n\nوتعمل الشركة حاليا على تسليم وحدات البرج السكني قبل نهاية العام، بينما تستمر أعمال التشطيب في المول التجاري.",
-          "links": [
-            {
-              "text": "عن الشركة",
-              "url": "zaki-contracting.example/about"
-            },
-            {
-              "text": "أسطول الشركة",
-              "url": "zaki-contracting.example/fleet"
-            },
-            {
-              "text": "اتصل بنا",
-              "url": "zaki-contracting.example/contact"
-            }
-          ]
-        },
-        {
-          "id": "company_services",
-          "url": "zaki-contracting.example/services",
-          "title": "خدماتنا",
-          "section": null,
-          "author": null,
-          "date": "2012-01-01",
-          "body": "تقدم الشركة خدمات المقاولات العامة والتشطيبات وأعمال الصيانة للمباني السكنية والتجارية، بأطقم فنية من الشركة.\n\nللاستفسار عن الأسعار والحجز، يمكن التواصل مع إدارة الشركة في مواعيد العمل الرسمية.",
-          "links": [
-            {
-              "text": "مشاريعنا",
-              "url": "zaki-contracting.example/projects"
-            },
-            {
-              "text": "اتصل بنا",
-              "url": "zaki-contracting.example/contact"
-            }
-          ]
-        },
-        {
-          "id": "company_contact",
-          "url": "zaki-contracting.example/contact",
-          "title": "اتصل بنا",
-          "section": null,
-          "author": null,
-          "date": "2012-01-01",
-          "body": "العنوان: 12 شارع التحرير، الدقي، الجيزة.\n\nالتليفون: 02 3345 6789 — مواعيد العمل: السبت إلى الخميس، من 9 صباحا حتى 5 مساء.",
-          "links": [
-            {
-              "text": "عن الشركة",
-              "url": "zaki-contracting.example/about"
-            },
-            {
-              "text": "أسطول الشركة",
-              "url": "zaki-contracting.example/fleet"
-            }
-          ]
-        }
-      ],
-      "tagline": "مقاولات عامة — الدقي، الجيزة"
-    },
-    {
-      "id": "search",
-      "name": "ابحث",
-      "url": "search:",
-      "discoveredVia": "news_extortion",
-      "results": {
-        "حادث فيصل": [
-          {
-            "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
-            "url": "cairo-news.example/extortion",
-            "snippet": "بوابة القاهرة الإخبارية"
-          },
-          {
-            "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
-            "url": "cairo-news.example/hospital",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "سيد عبد الله": [
-          {
-            "title": "سيد عبد الله — صاحب محل قطع غيار، فيصل",
-            "url": "",
-            "snippet": "دليل المحلات"
-          },
-          {
-            "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
-            "url": "cairo-news.example/hospital",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "شركة زكي": [
-          {
-            "title": "شركة زكي للمقاولات — الدقي",
-            "url": "zaki-contracting.example/about",
-            "snippet": "شركة زكي للمقاولات"
-          },
-          {
-            "title": "أسطول الشركة",
-            "url": "zaki-contracting.example/fleet",
-            "snippet": "شركة زكي للمقاولات"
-          },
-          {
-            "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
-            "url": "cairo-news.example/extortion",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "فؤاد زكي": [
-          {
-            "title": "شركة زكي للمقاولات — الدقي",
-            "url": "zaki-contracting.example/about",
-            "snippet": "شركة زكي للمقاولات"
-          },
-          {
-            "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
-            "url": "cairo-news.example/extortion",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "القصر العيني": [
-          {
-            "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
-            "url": "cairo-news.example/hospital",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "قطع غيار": [
-          {
-            "title": "سيد عبد الله — صاحب محل قطع غيار، فيصل",
-            "url": "",
-            "snippet": "دليل المحلات"
-          },
-          {
-            "title": "سرقة محل قطع غيار في شارع السودان",
-            "url": "cairo-news.example/theft",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "فيصل": [
-          {
-            "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
-            "url": "cairo-news.example/extortion",
-            "snippet": "بوابة القاهرة الإخبارية"
-          },
-          {
-            "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
-            "url": "cairo-news.example/hospital",
-            "snippet": "بوابة القاهرة الإخبارية"
-          }
-        ],
-        "الدقي": [
-          {
-            "title": "شركة زكي للمقاولات — الدقي",
-            "url": "zaki-contracting.example/about",
-            "snippet": "شركة زكي للمقاولات"
-          }
-        ]
-      },
-      "tagline": "ابحث في الويب"
-    }
-  ],
-  "clues": [
-    {
-      "id": "c1",
-      "title": "الحادثة حصلت فعلا — عربية خبطت راجل وهربت",
-      "sources": [
-        "video",
-        "memo",
-        "news_extortion"
-      ],
-      "packItem": "video"
-    },
-    {
-      "id": "c2",
-      "title": "النمرة م ر ك 5182",
-      "sources": [
-        "memo",
-        "photo_hamdy_car",
-        "site_fleet"
-      ],
-      "packItem": "memo"
-    },
-    {
-      "id": "c3",
-      "title": "العربية عربية شركة زكي",
-      "sources": [
-        "site_fleet",
-        "photo_hamdy_car",
-        "talk_jaber_e6"
-      ],
-      "packItem": "hamdy_car"
-    },
-    {
-      "id": "c4",
-      "title": "حمدي كان سايق ليلة الأربعاء",
-      "sources": [
-        "talk_hamdy",
-        "photo_hamdy_car",
-        "talk_group"
-      ],
-      "packItem": "talk_hamdy"
-    },
-    {
-      "id": "c5",
-      "title": "الدين: 15 ألف جنيه من سبتمبر، ميعاد 30 نوفمبر",
-      "sources": [
-        "sms_sayed",
-        "calendar_debt",
-        "call_sayed"
-      ],
-      "packItem": "sms_sayed"
-    },
-    {
-      "id": "c6",
-      "title": "سيد كان بيضغط ويهدد بالقسم",
-      "sources": [
-        "sms_sayed",
-        "call_sayed",
-        "photo_argument_stand"
-      ],
-      "packItem": "sms_sayed"
-    },
-    {
-      "id": "c7",
-      "title": "الحادثة كانت عمد مش صدفة",
-      "sources": [
-        "sms_sayed",
-        "video",
-        "threat"
-      ],
-      "packItem": "video"
-    },
-    {
-      "id": "c8",
-      "title": "بلال اتضرب عشان الفيديو",
-      "sources": [
-        "threat",
-        "talk_jaber",
-        "photo_wound_photo"
-      ],
-      "packItem": "threat"
-    },
-    {
-      "id": "c9",
-      "title": "بلال مش مبتز — البلاغ كان علني",
-      "sources": [
-        "call_company",
-        "mail_company",
-        "talk_hamdy"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c10",
-      "title": "المصاب عايش في القصر العيني",
-      "sources": [
-        "news_hospital",
-        "talk_jaber"
-      ],
-      "packItem": "jaber_account"
-    },
-    {
-      "id": "c11",
-      "title": "الإكصدام مخبوط من أواخر نوفمبر — مش من الحادثة",
-      "sources": [
-        "photo_bilal_taxi",
-        "talk_saeed"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c12",
-      "title": "سلفة جابر 3000 جنيه، وبلال رد 1500 منها",
-      "sources": [
-        "sms_jaber",
-        "talk_jaber"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c13",
-      "title": "السرقة كانت في محل تاني وشارع تاني",
-      "sources": [
-        "news_theft",
-        "talk_jaber"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c14",
-      "title": "حجة غياب حمدي كذبة — كان عند الموقف ليلة الخميس",
-      "sources": [
-        "talk_hamdy",
-        "talk_jaber",
-        "call_log"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c15",
-      "title": "بلال ماكانش سكران — كان في وردية شغل",
-      "sources": [
-        "sms_fatma",
-        "talk_jaber",
-        "calendar_shift"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c16",
-      "title": "بلال قال لحمدي عن الفيديو الصبح",
-      "sources": [
-        "talk_hamdy",
-        "threat"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c17",
-      "title": "مكالمة الشركة 4:12 دقيقة كانت بلاغا علنيا",
-      "sources": [
-        "call_company",
-        "mail_company"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c18",
-      "title": "فؤاد صاحب العربية بس، مش السواق",
-      "sources": [
-        "site_company",
-        "photo_hamdy_car"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c19",
-      "title": "العربية هربت من غير ما تقف",
-      "sources": [
-        "video",
-        "talk_jaber"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c20",
-      "title": "الموبايل وقع وحمدي هرب قبل ما يمسحه",
-      "sources": [
-        "talk_jaber",
-        "photo_wound_photo"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c21",
-      "title": "بلال كان في وردية ليلة الحادثة",
-      "sources": [
-        "calendar_shift",
-        "memo"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c22",
-      "title": "ميعاد الدين فات يوم 30 نوفمبر",
-      "sources": [
-        "calendar_debt",
-        "sms_sayed"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c23",
-      "title": "التهديد وصل من رقم حمدي نفسه",
-      "sources": [
-        "threat",
-        "call_hamdy"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c24",
-      "title": "الفويس ميل تهديد تاني من حمدي",
-      "sources": [
-        "voicemail",
-        "call_missed_hamdy"
-      ],
-      "packItem": null
-    },
-    {
-      "id": "c25",
-      "title": "الخبر الأول ماذكرش اسم المصاب",
-      "sources": [
-        "news_extortion",
-        "news_hospital"
-      ],
-      "packItem": null
-    }
-  ],
-  "pack": [
-    {
-      "id": "video",
-      "label": "الفيديو",
-      "hint": "الجاليري — أحدث حاجة",
-      "target": {
-        "kind": "video",
-        "ref": "hit_run"
-      }
-    },
-    {
-      "id": "memo",
-      "label": "الميمو الصوتي",
-      "hint": "التسجيلات",
-      "target": {
-        "kind": "audio",
-        "ref": "memo"
-      }
-    },
-    {
-      "id": "hamdy_car",
-      "label": "صورة حمدي مع العربية",
-      "hint": "الجاليري — 7 ديسمبر",
-      "target": {
-        "kind": "photo",
-        "ref": "hamdy_car"
-      }
-    },
-    {
-      "id": "talk_hamdy",
-      "label": "شات Talk مع حمدي",
-      "hint": "Talk — حمدي",
-      "target": {
-        "kind": "talk",
-        "ref": 1
-      }
-    },
-    {
-      "id": "sms_sayed",
-      "label": "SMS سيد (الدين)",
-      "hint": "الرسايل — سيد عبد الله",
-      "target": {
-        "kind": "sms",
-        "ref": 4
-      }
-    },
-    {
-      "id": "call_sayed",
-      "label": "مكالمة سيد",
-      "hint": "سجل المكالمات — الثلاثاء 11 ديسمبر",
-      "target": {
-        "kind": "call",
-        "ref": "sayed"
-      }
-    },
-    {
-      "id": "argument_photo",
-      "label": "صورة الخناقة",
-      "hint": "الجاليري — 11 ديسمبر",
-      "target": {
-        "kind": "photo",
-        "ref": "argument_stand"
-      }
-    },
-    {
-      "id": "threat",
-      "label": "التهديد",
-      "hint": "SMS حمدي + البريد الصوتي",
-      "target": {
-        "kind": "sms",
-        "ref": 1
-      }
-    },
-    {
-      "id": "jaber_account",
-      "label": "شهادة جابر",
-      "hint": "Talk — جابر",
-      "target": {
-        "kind": "talk",
-        "ref": 2
-      }
-    }
-  ],
-  "deductions": {
-    "d1": {
-      "question": "إيه اللي حصل لبلال يوم الخميس؟",
-      "options": [
-        "اتضرب عشان الفيديو",
-        "وقع وهو سكران",
-        "اتخانق على فلوس",
-        "عمل حادثة وهو سايق"
-      ],
-      "correct": 0
-    },
-    "t1": {
-      "title": "رتّب اللي حصل الأربعاء والخميس بالترتيب الصحيح",
-      "items": [
-        "بلال صوّر الحادثة",
-        "بلال سجّل الميمو",
-        "بلال قال لحمدي الصبح",
-        "بلال كلّم الشركة العصر",
-        "رسالة التهديد",
-        "الضرب في الحارة"
-      ],
-      "order": [
-        0,
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "shuffle": [
-        3,
-        0,
-        5,
-        1,
-        4,
-        2
-      ]
-    },
-    "d2": {
-      "title": "القرار النهائي",
-      "questions": [
-        {
-          "q": "مين اللي كان سايق؟",
-          "options": [
-            {
-              "text": "حمدي",
-              "result": "correct"
-            },
-            {
-              "text": "فؤاد زكي",
-              "result": "c1"
-            },
-            {
-              "text": "بلال",
-              "result": "c4"
-            },
-            {
-              "text": "سواق مجهول",
-              "result": "c1"
-            }
-          ]
-        },
-        {
-          "q": "تعمل إيه بالفيديو؟",
-          "options": [
-            {
-              "text": "أوديه للبوليس",
-              "result": "correct"
-            },
-            {
-              "text": "أمسحه",
-              "result": "c2"
-            },
-            {
-              "text": "أواجه حمدي بيه لوحدي",
-              "result": "c3"
-            }
-          ]
-        },
-        {
-          "q": "إيه أقوى دليل؟",
-          "options": [
-            {
-              "text": "الفيديو والميمو والتهديد مع بعض",
-              "result": "correct"
-            },
-            {
-              "text": "الفيديو لوحده",
-              "result": "c1"
-            },
-            {
-              "text": "شهادة جابر لوحدها",
-              "result": "c1"
-            },
-            {
-              "text": "النمرة لوحدها",
-              "result": "c1"
-            }
-          ]
-        }
-      ]
-    }
+  {
+   "id": "sayed",
+   "name": "سيد عبد الله",
+   "role": "victim",
+   "age": 47,
+   "avatar": "profile_sayed.jpg",
+   "desc": "راجل مصري، جسم تقيل، شنب سميك فيه شيب، قميص كاروهات أو جلابية، صاحب محل قطع غيار جنب الموقف. سلّف حمدي 15 ألف جنيه."
   },
-  "endings": {
-    "a": {
-      "title": "الحقيقة كاملة",
-      "text": "الفيديو والحزمة يتقدموا للبوليس؛ حمدي يتقبض عليه؛ أهل سيد يعرفوا الحقيقة؛ تهمة الابتزاز ضد بلال تسقط؛ فؤاد يتبرأ من السواقة — عربيته بس. بلال يسترجع كرامته."
-    },
-    "b": {
-      "title": "نص الحقيقة",
-      "text": "الفيديو يوصل للبوليس والحادثة تتسجل، وبلال يتبرأ من الابتزاز — لكن حمدي مش متحدد كسواق، والقضية تفضل «هروب مجهول»، وأهل سيد مبيعرفوش مين عمل كده. العدالة ناقصة."
-    },
-    "c": {
-      "variants": {
-        "c1": {
-          "title": "خطوة غلط — اتهام فؤاد",
-          "text": "بلال يتهم صاحب العربية بالسواقة. فؤاد يثبت إنه كان في فرح عائلي ليلة الأربعاء، عنده شهود، ويرفع قضية تشهير على بلال. حمدي يهرب."
-        },
-        "c2": {
-          "title": "خطوة غلط — مسح الفيديو",
-          "text": "بلال يمسح الفيديو خوفا من التهديد. الدليل الوحيد يضيع؛ تهمة الابتزاز تفضل معلقة؛ حمدي حر."
-        },
-        "c3": {
-          "title": "خطوة غلط — مواجهة حمدي لوحده",
-          "text": "بلال يواجه حمدي في الموقف من غير بوليس. حمدي يهدده تاني، والموقف يتوتر، والفيديو يبقى في خطر."
-        },
-        "c4": {
-          "title": "خطوة غلط — بلال يتهم نفسه",
-          "text": "بلال يقول إنه هو اللي كان سايق العربية ليلة الأربعاء. البوليس ياخد كلامه على محمل الجد، والفيديو اللي بيبرّئه محدش بيفتحه؛ حمدي يختفي من الصورة، وتهمة الابتزاز تفضل معلقة على بلال."
-        }
-      }
-    }
+  {
+   "id": "fouad",
+   "name": "فؤاد زكي",
+   "role": "carOwner",
+   "age": 55,
+   "avatar": null,
+   "desc": "راجل مصري، شعر رمادي، بدلة غامقة، صاحب «شركة زكي للمقاولات» في الدقي، وصاحب الكورولا السودا."
   },
-  "eventsScript": [
-    {
-      "id": "e1",
-      "trigger": "game_start",
-      "delaySec": 5,
-      "action": {
-        "type": "sms",
-        "contact": 5,
-        "body": "صحيت يا بلال؟",
-        "time": "2012-12-15T08:00",
-        "notification": {
-          "title": "رسالة جديدة من فاطمة",
-          "detail": "صحيت يا بلال؟",
-          "app": "messaging",
-          "target": 5
-        }
-      }
-    },
-    {
-      "id": "e2",
-      "trigger": "video_opened",
-      "delaySec": 8,
-      "action": {
-        "type": "talk",
-        "contact": 2,
-        "messages": [
-          "يا بلال أنا اللي صرخت ليلة الخميس في الحارة، شفت حمدي فوقك وهو بيضربك على راسك",
-          "وسمعت الراجل اللي اتخبط عايش في القصر العيني"
-        ],
-        "time": "2012-12-14T17:00",
-        "notification": {
-          "title": "رسالة جديدة من جابر على Talk",
-          "detail": "شفت حمدي فوقك في الحارة ليلة الخميس",
-          "app": "talk",
-          "target": 2
-        }
-      }
-    },
-    {
-      "id": "e3",
-      "trigger": "lawyer_mail_opened",
-      "delaySec": 6,
-      "action": {
-        "type": "notify_audio",
-        "audio": "voicemail",
-        "notification": {
-          "title": "بريد صوتي جديد",
-          "detail": "من حمدي — الجمعة 11:00",
-          "app": "recordings",
-          "target": "voicemail"
-        }
-      }
-    },
-    {
-      "id": "e4",
-      "trigger": "hamdy_car_photo_opened",
-      "delaySec": 8,
-      "action": {
-        "type": "notify",
-        "notification": {
-          "title": "بوابة القاهرة",
-          "detail": "تحديث: المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
-          "app": "browser",
-          "url": "cairo-news.example/hospital"
-        }
-      }
-    },
-    {
-      "id": "e5",
-      "trigger": "d1_passed",
-      "delaySec": 6,
-      "action": {
-        "type": "talk",
-        "contact": 1,
-        "messages": [
-          "إنت كويس؟ سمعت إنك تعبان. أنا كنت في البيت مع أهلي ليلة الخميس، معرفتش اللي حصلك غير دلوقتي"
-        ],
-        "time": "2012-12-15",
-        "notification": {
-          "title": "رسالة جديدة من حمدي على Talk",
-          "detail": "إنت كويس؟ سمعت إنك تعبان",
-          "app": "talk",
-          "target": 1
-        }
-      }
-    },
-    {
-      "id": "e6",
-      "trigger": "argument_photo_opened",
-      "delaySec": 10,
-      "action": {
-        "type": "talk",
-        "contact": 2,
-        "messages": [
-          "العربية اللي خبطت الراجل دي عربية الشركة، أنا عارفها، الكورولا السودا بتاعة البيه"
-        ],
-        "time": "2012-12-14",
-        "notification": {
-          "title": "رسالة جديدة من جابر على Talk",
-          "detail": "دي عربية الشركة",
-          "app": "talk",
-          "target": 2
-        }
-      }
-    },
-    {
-      "id": "e7",
-      "trigger": "pack_pinned_7",
-      "delaySec": 8,
-      "action": {
-        "type": "sms",
-        "contact": 5,
-        "body": "روح القسم يا بلال",
-        "notification": {
-          "title": "رسالة جديدة من فاطمة",
-          "detail": "روح القسم يا بلال",
-          "app": "messaging",
-          "target": 5
-        }
-      }
-    },
-    {
-      "id": "e8",
-      "trigger": "chapter4_entered",
-      "delaySec": 5,
-      "action": {
-        "type": "missed_call",
-        "number": "02 3381 0000",
-        "notification": {
-          "title": "مكالمة فائتة",
-          "detail": "قسم شرطة بولاق الدكرور",
-          "app": "phone"
-        }
-      }
-    }
-  ],
-  "chapters": [
-    {
-      "id": 1,
-      "title": "صحيت من النوم",
-      "objective": "شوف آخر حاجة على موبايلك — افتح الفيديو واقرأ إيميل المحامي أو الخبر أو رسالة سيد.",
-      "hint": "الفيديو في الجاليري أحدث حاجة، وإيميل المحامي لسه مقروء.",
-      "gate": {
-        "requires": [
-          "video_opened"
-        ],
-        "any2": [
-          "lawyer_read",
-          "news_read",
-          "sayed_read"
-        ]
-      }
-    },
-    {
-      "id": 2,
-      "title": "تلات أيام ضايعة",
-      "objective": "ركّب الأربعاء والخميس والجمعة من الرسايل والشاتات والصور والمكالمات.",
-      "hint": "الميمو الصوتي والتسجيلات هيفكروك بحاجات مهمة.",
-      "gate": {
-        "requires": [
-          "d1_passed"
-        ]
-      }
-    },
-    {
-      "id": 3,
-      "title": "مين اللي سايق",
-      "objective": "قارن الروايات: مين اللي كان سايق فعلا؟",
-      "hint": "حمدي قال إنه كان راجع بالعربية 11 وربع بالليل.",
-      "gate": {
-        "requires": [
-          "t1_passed"
-        ]
-      }
-    },
-    {
-      "id": 4,
-      "title": "الفيديو",
-      "objective": "جمّع حزمة الأدلة (9 عناصر) وقرر هتعمل إيه بالفيديو.",
-      "hint": "ثبّت كل دليل تلاقيه من دفتر الملاحظات.",
-      "gate": null
-    }
+  {
+   "id": "jaber",
+   "name": "جابر",
+   "role": "witness",
+   "age": 41,
+   "avatar": "profile_jaber.jpg",
+   "desc": "راجل مصري، رفيع، شعر قصير فيه شيب، لابس كاب، سواق تاكسي قديم في الموقف."
+  },
+  {
+   "id": "ehab",
+   "name": "إيهاب منصور",
+   "role": "lawyer",
+   "age": null,
+   "avatar": null,
+   "desc": "محامي الشركة — إيميل بس، ملهوش صورة ولا ظهور."
+  },
+  {
+   "id": "saeed",
+   "name": "سعيد",
+   "role": "filler",
+   "age": 30,
+   "avatar": null,
+   "desc": "شاب مصري، شعر قصير، تيشيرت — سواق زميل."
+  }
+ ],
+ "contacts": [
+  {
+   "id": 1,
+   "name": "حمدي",
+   "phone": "0111 555 0278",
+   "photo": "profile_hamdy.jpg",
+   "talk": true
+  },
+  {
+   "id": 2,
+   "name": "جابر",
+   "phone": "0122 555 0193",
+   "photo": "profile_jaber.jpg",
+   "talk": true
+  },
+  {
+   "id": 3,
+   "name": "سعيد",
+   "phone": "0100 555 0671",
+   "talk": true
+  },
+  {
+   "id": 4,
+   "name": "سيد عبد الله",
+   "phone": "0100 555 0441",
+   "photo": "profile_sayed.jpg",
+   "talk": false
+  },
+  {
+   "id": 5,
+   "name": "فاطمة",
+   "phone": "0115 555 0826",
+   "photo": "profile_fatma.jpg",
+   "talk": false,
+   "favorite": true
+  },
+  {
+   "id": 6,
+   "name": "بلال",
+   "phone": "0100 555 0134",
+   "photo": "profile_bilal.jpg",
+   "talk": false
+  },
+  {
+   "id": 7,
+   "name": "شركة زكي للمقاولات",
+   "phone": "02 3345 6789",
+   "email": "info@zaki-contracting.example",
+   "company": "شركة زكي للمقاولات",
+   "talk": false
+  },
+  {
+   "id": 8,
+   "name": "قسم شرطة بولاق الدكرور",
+   "phone": "02 3381 0000",
+   "talk": false
+  }
+ ],
+ "contactGroups": [
+  {
+   "id": "friends",
+   "name": "Friends",
+   "members": [
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "id": "family",
+   "name": "Family",
+   "members": [
+    5,
+    6
+   ]
+  }
+ ],
+ "callHistory": [
+  {
+   "number": "0100 555 0671",
+   "time": 1511973000000,
+   "duration": 200,
+   "connected": true,
+   "type": "outgoing"
+  },
+  {
+   "number": "0122 555 0193",
+   "time": 1512392400000,
+   "duration": 105,
+   "connected": true,
+   "type": "incoming"
+  },
+  {
+   "number": "0115 555 0826",
+   "time": 1512929400000,
+   "duration": 95,
+   "connected": true,
+   "type": "incoming"
+  },
+  {
+   "number": "0100 555 0441",
+   "time": 1513081200000,
+   "duration": 125,
+   "connected": true,
+   "type": "incoming"
+  },
+  {
+   "number": "0115 555 0826",
+   "time": 1513186200000,
+   "duration": 70,
+   "connected": true,
+   "type": "outgoing"
+  },
+  {
+   "number": "02 3345 6789",
+   "time": 1513257600000,
+   "duration": 252,
+   "connected": true,
+   "type": "outgoing"
+  },
+  {
+   "number": "0111 555 0278",
+   "time": 1513280700000,
+   "duration": 38,
+   "connected": true,
+   "type": "incoming"
+  },
+  {
+   "number": "0111 555 0278",
+   "time": 1513328400000,
+   "duration": 0,
+   "connected": false,
+   "type": "missed"
+  },
+  {
+   "number": "02 3381 0000",
+   "time": 1513339200000,
+   "duration": 0,
+   "connected": false,
+   "type": "missed"
+  },
+  {
+   "number": "0115 555 0826",
+   "time": 1513359300000,
+   "duration": 0,
+   "connected": false,
+   "type": "missed"
+  }
+ ],
+ "messages": [
+  {
+   "id": 1,
+   "contact": 5,
+   "body": "هات عيش وانت جاي من الوردية",
+   "mine": false,
+   "timestamp": 1511431200000,
+   "read": true
+  },
+  {
+   "id": 2,
+   "contact": 5,
+   "body": "حاضر يا أمي",
+   "mine": true,
+   "timestamp": 1511431500000,
+   "read": true
+  },
+  {
+   "id": 3,
+   "contact": 5,
+   "body": "صحيت؟ كلت؟",
+   "mine": false,
+   "timestamp": 1513359000000,
+   "read": false
+  },
+  {
+   "id": 4,
+   "contact": 5,
+   "body": "إنت كنت سكران ليلة الخميس؟ لقيت ريحتك غريبة",
+   "mine": false,
+   "timestamp": 1513359120000,
+   "read": false
+  },
+  {
+   "id": 5,
+   "contact": 4,
+   "body": "قطع الغيار اللي طلبتها وصلت، تعالى خدها",
+   "mine": false,
+   "timestamp": 1511431200000,
+   "read": true
+  },
+  {
+   "id": 6,
+   "contact": 4,
+   "body": "هعدي عليك بكره",
+   "mine": true,
+   "timestamp": 1511431800000,
+   "read": true
+  },
+  {
+   "id": 7,
+   "contact": 4,
+   "body": "يا بلال إنت صاحبه، قول لحمدي الفلوس الـ15 ألف بقالها 3 شهور، ولو مجتش لحد آخر الأسبوع هروح القسم",
+   "mine": false,
+   "timestamp": 1513168200000,
+   "read": true
+  },
+  {
+   "id": 8,
+   "contact": 1,
+   "body": "ماتش الأهلي النهارده، هتتفرج؟",
+   "mine": false,
+   "timestamp": 1512928800000,
+   "read": true
+  },
+  {
+   "id": 9,
+   "contact": 1,
+   "body": "أنا في الوردية، هسمعه في الراديو",
+   "mine": true,
+   "timestamp": 1512929100000,
+   "read": true
+  },
+  {
+   "id": 10,
+   "contact": 1,
+   "body": "امسح الفيديو يا بلال وإلا هتندم",
+   "mine": false,
+   "timestamp": 1513279800000,
+   "read": false
+  },
+  {
+   "id": 11,
+   "contact": 2,
+   "body": "بعتلك الـ3000 يا بلال، خدهم ومتشغلش بالك",
+   "mine": false,
+   "timestamp": 1509789600000,
+   "read": true
+  },
+  {
+   "id": 12,
+   "contact": 2,
+   "body": "بعتلك 1500 يا جابر، الباقي أول الشهر الجاي",
+   "mine": true,
+   "timestamp": 1512208800000,
+   "read": true
+  },
+  {
+   "id": 13,
+   "contact": 3,
+   "body": "ماتش الأهلي النهارده؟",
+   "mine": false,
+   "timestamp": 1511888400000,
+   "read": true
+  },
+  {
+   "id": 14,
+   "contact": 3,
+   "body": "هشوفه لو خلصت الوردية بدري",
+   "mine": true,
+   "timestamp": 1511888700000,
+   "read": true
+  }
+ ],
+ "talkChats": [
+  {
+   "contact": 1,
+   "body": "البيه عايزني أسوقه الليلة",
+   "mine": false,
+   "time": "2017-12-11T21:00"
+  },
+  {
+   "contact": 1,
+   "body": "خلصت مع البيه، راجع بالعربية للجراج",
+   "mine": false,
+   "time": "2017-12-13T23:15"
+  },
+  {
+   "contact": 1,
+   "body": "أنا شفت حادثة امبارح وصورتها",
+   "mine": true,
+   "time": "2017-12-14T09:15"
+  },
+  {
+   "contact": 1,
+   "body": "حادثة إيه؟ وصورت إيه بالظبط؟",
+   "mine": false,
+   "time": "2017-12-14T09:20"
+  },
+  {
+   "contact": 2,
+   "body": "هتيجي القهوة بعد الوردية؟",
+   "mine": false,
+   "time": "2017-12-06T20:00"
+  },
+  {
+   "contact": 2,
+   "body": "لو خلصت بدري هعدي",
+   "mine": true,
+   "time": "2017-12-06T20:05"
+  },
+  {
+   "contact": 3,
+   "body": "الإكصدام اتخبط إمتى؟",
+   "mine": false,
+   "time": "2017-11-28T19:30"
+  },
+  {
+   "contact": 3,
+   "body": "من أواخر نوفمبر، خبطة في الموقف",
+   "mine": true,
+   "time": "2017-11-28T19:35"
+  },
+  {
+   "contact": 3,
+   "body": "ماتش الأهلي والزمالك النهارده، مين هيكسب؟",
+   "mine": false,
+   "time": "2017-11-30T19:00"
+  },
+  {
+   "contact": 3,
+   "body": "الأهلي طبعا",
+   "mine": true,
+   "time": "2017-11-30T19:05"
+  },
+  {
+   "contact": 9,
+   "body": "مين وردية الليلة؟",
+   "mine": false,
+   "fromName": "سعيد",
+   "time": "2017-12-09T20:00"
+  },
+  {
+   "contact": 9,
+   "body": "أنا خلصت، بلال الليلة عليه",
+   "mine": false,
+   "fromName": "جابر",
+   "time": "2017-12-09T20:05"
+  },
+  {
+   "contact": 9,
+   "body": "ماتش الأهلي النهارده، حد هيتفرج؟",
+   "mine": false,
+   "fromName": "سعيد",
+   "time": "2017-12-11T19:00"
+  },
+  {
+   "contact": 9,
+   "body": "حمدي بيشتغل عند البيه كتير اليومين دول، كل يوم بياخد العربية",
+   "mine": false,
+   "fromName": "جابر",
+   "time": "2017-12-11T19:10"
+  }
+ ],
+ "talkGroups": {
+  "9": [
+   "1",
+   "2",
+   "3"
   ]
+ },
+ "talkGroupNames": {
+  "9": "سواقين الموقف"
+ },
+ "gmail": [
+  {
+   "id": "mail_company",
+   "from": "شركة زكي للمقاولات",
+   "address": "info@zaki-contracting.example",
+   "subject": "تم تحويل بلاغك للشؤون القانونية",
+   "body": "السيد بلال،\n\nتم استلام بلاغك عن الحادثة التي شاهدتها، وتم تحويله إلى الشؤون القانونية.\n\nللاطلاع على أسطول الشركة:\nzaki-contracting.example/fleet\n\nشركة زكي للمقاولات",
+   "label": "Inbox",
+   "important": true,
+   "personal": "only",
+   "created": 1513261800000,
+   "read": false,
+   "starred": false
+  },
+  {
+   "id": "mail_lawyer",
+   "from": "إيهاب منصور — مكتب المحاماة",
+   "address": "ehab.mansour@zaki-law.example",
+   "subject": "إنذار: احذف الفيديو أو قضية ابتزاز",
+   "body": "السيد بلال،\n\nموكلي شركة زكي للمقاولات يطالبك بحذف الفيديو الذي تزعم أنه يوثق حادثة، والتوقف عن ابتزاز موكلي بمبلغ 50,000 جنيه.\n\nإن لم يتم الحذف خلال 48 ساعة، سنرفع ضدك قضية ابتزاز.\n\nاقرأ الخبر هنا:\ncairo-news.example/extortion\n\nإيهاب منصور، محامي الشركة",
+   "label": "Inbox",
+   "important": true,
+   "personal": "only",
+   "created": 1513324800000,
+   "read": false,
+   "starred": false
+  },
+  {
+   "id": "mail_bill",
+   "from": "خدمة عملاء المحمول",
+   "address": "care@mobile.example",
+   "subject": "فاتورة شهر ديسمبر",
+   "body": "فاتورة شهر ديسمبر: 85 جنيه.\nآخر موعد للسداد: 25 ديسمبر 2017.",
+   "label": "Inbox",
+   "important": false,
+   "personal": "only",
+   "created": 1512640800000,
+   "read": true,
+   "starred": false
+  },
+  {
+   "id": "mail_ad",
+   "from": "عروض وتخفيضات",
+   "address": "offers@deals.example",
+   "subject": "عروض نهاية السنة",
+   "body": "خصومات نهاية السنة على كل حاجة. العرض ساري لحد آخر ديسمبر.",
+   "label": "Inbox",
+   "important": false,
+   "personal": "only",
+   "created": 1512727200000,
+   "read": true,
+   "starred": false
+  },
+  {
+   "id": "mail_booking",
+   "from": "حجز تذاكر",
+   "address": "booking@tickets.example",
+   "subject": "تأكيد حجزك",
+   "body": "تم تأكيد حجزك. احتفظ برقم الحجز معك أثناء السفر.",
+   "label": "Inbox",
+   "important": false,
+   "personal": "only",
+   "created": 1511431200000,
+   "read": true,
+   "starred": false
+  }
+ ],
+ "photos": [
+  {
+   "id": "wound_photo",
+   "file": "wound_photo.jpg",
+   "caption": "جرح في راسي، فاطمة صورتني في المراية",
+   "note": "الراس متلفة بضمادة فوق العين الشمال",
+   "date": "2017-12-15",
+   "created": 1513332000000,
+   "album": "camera",
+   "evidence": true
+  },
+  {
+   "id": "street_morning",
+   "file": "street_morning.jpg",
+   "caption": "شارع فيصل الصبح",
+   "note": "آثار فرامل باينة على الأسفلت",
+   "date": "2017-12-14",
+   "created": 1513238400000,
+   "album": "camera",
+   "evidence": true
+  },
+  {
+   "id": "argument_stand",
+   "file": "argument_stand.jpg",
+   "caption": "سيد بيزعق لحمدي في الموقف",
+   "note": "سيد واقف قدام حمدي وبيشاور بإيده",
+   "date": "2017-12-12",
+   "created": 1513094400000,
+   "album": "camera",
+   "evidence": true
+  },
+  {
+   "id": "hamdy_car",
+   "file": "hamdy_car.jpg",
+   "caption": "حمدي ساند على الكورولا السودا في الموقف",
+   "note": "النمرة باينة على العربية: م ر ك 5182",
+   "date": "2017-12-08",
+   "created": 1512727200000,
+   "album": "camera",
+   "evidence": true
+  },
+  {
+   "id": "bilal_taxi",
+   "file": "bilal_taxi.jpg",
+   "caption": "التاكسي بتاعي في الموقف",
+   "note": "الإكصدام الأمامي مخبوط",
+   "date": "2017-11-29",
+   "created": 1511973000000,
+   "album": "camera",
+   "evidence": true
+  },
+  {
+   "id": "victim_shop",
+   "file": "victim_shop.jpg",
+   "caption": "واجهة محل قطع الغيار",
+   "note": "اليافطة مكتوب عليها: قطع غيار سيد عبد الله",
+   "date": "2017-12-06",
+   "created": 1512583200000,
+   "album": "camera",
+   "evidence": true
+  },
+  {
+   "id": "stand_morning",
+   "file": "stand_morning.jpg",
+   "caption": "الموقف الصبح، التاكسيات واقفة",
+   "date": "2017-12-09",
+   "created": 1512842400000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "nile_corniche",
+   "file": "nile_corniche.jpg",
+   "caption": "الكورنيش بالليل من التاكسي",
+   "date": "2017-12-10",
+   "created": 1512929400000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "food_koshary",
+   "file": "food_koshary.jpg",
+   "caption": "طبق كشري",
+   "date": "2017-12-07",
+   "created": 1512640800000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "mother_kitchen",
+   "file": "mother_kitchen.jpg",
+   "caption": "أمي في المطبخ",
+   "date": "2017-12-11",
+   "created": 1513018800000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "football_tv",
+   "file": "football_tv.jpg",
+   "caption": "الماتش على التليفزيون",
+   "date": "2017-11-30",
+   "created": 1512064800000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "friends_cafe",
+   "file": "friends_cafe.jpg",
+   "caption": "أنا وصحابي السواقين على القهوة",
+   "date": "2017-12-09",
+   "created": 1512842400000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "cairo_traffic",
+   "file": "cairo_traffic.jpg",
+   "caption": "زحمة من شباك التاكسي",
+   "date": "2017-12-12",
+   "created": 1513081200000,
+   "album": "camera",
+   "evidence": false
+  },
+  {
+   "id": "profile_bilal",
+   "file": "profile_bilal.jpg",
+   "caption": "بلال",
+   "date": "2017-11-23",
+   "created": 1511431200000,
+   "album": "profiles",
+   "evidence": false
+  },
+  {
+   "id": "profile_hamdy",
+   "file": "profile_hamdy.jpg",
+   "caption": "حمدي",
+   "date": "2017-11-23",
+   "created": 1511431200000,
+   "album": "profiles",
+   "evidence": false
+  },
+  {
+   "id": "profile_jaber",
+   "file": "profile_jaber.jpg",
+   "caption": "جابر",
+   "date": "2017-11-23",
+   "created": 1511431200000,
+   "album": "profiles",
+   "evidence": false
+  },
+  {
+   "id": "profile_sayed",
+   "file": "profile_sayed.jpg",
+   "caption": "سيد عبد الله",
+   "date": "2017-11-23",
+   "created": 1511431200000,
+   "album": "profiles",
+   "evidence": false
+  },
+  {
+   "id": "profile_fatma",
+   "file": "profile_fatma.jpg",
+   "caption": "فاطمة",
+   "date": "2017-11-23",
+   "created": 1511431200000,
+   "album": "profiles",
+   "evidence": false
+  }
+ ],
+ "videos": [
+  {
+   "id": "hit_run",
+   "name": "فيديو الحادثة",
+   "file": "story/assets/video/video_hit_run.mp4",
+   "poster": "story/assets/photos/video_poster.jpg",
+   "duration": 8,
+   "date": "2017-12-13T23:40",
+   "created": 1513201200000,
+   "caption": "عربية سودا خبطت راجل وكملت",
+   "note": "متصور من التاكسي، الأربعاء 13 ديسمبر 23:40",
+   "placeholder": false
+  }
+ ],
+ "audios": [
+  {
+   "id": "memo",
+   "file": "story/assets/audio/memo_after_accident.mp3",
+   "duration": 25,
+   "date": "2017-12-13T23:47",
+   "created": 1513201620000,
+   "title": "ميمو بعد الحادثة",
+   "placeholder": false,
+   "transcript": "أنا بلال... الساعة 11 و40 بالليل... عربية سودا، النمرة م ر ك 5182... خبطت راجل في شارع فيصل وكملت... الراجل واقع في الشارع... أنا واقف بتفرج، مش عارف أعمل إيه."
+  },
+  {
+   "id": "voicemail",
+   "file": "story/assets/audio/voicemail_threat.mp3",
+   "duration": 15,
+   "date": "2017-12-15T11:00",
+   "created": 1513328400000,
+   "title": "بريد صوتي من حمدي",
+   "placeholder": false,
+   "transcript": "يا بلال... أنا قلتلك امسح الفيديو. لسه مستني... لو الفيديو ده طلع لحد، هتندم. امسحه وخلّص."
+  }
+ ],
+ "events": [
+  {
+   "id": 1,
+   "date": "2017-12-13",
+   "title": "وردية ليلية 8م–6ص",
+   "time": "20:00",
+   "description": "وردية ليلية من 8 مساء لـ6 الصبح"
+  },
+  {
+   "id": 2,
+   "date": "2017-12-14",
+   "title": "وردية ليلية 8م–6ص",
+   "time": "20:00",
+   "description": "وردية ليلية من 8 مساء لـ6 الصبح"
+  },
+  {
+   "id": 3,
+   "date": "2017-11-30",
+   "title": "فكّر حمدي بفلوس سيد — 15 ألف",
+   "time": "09:00",
+   "description": "التذكير اتحط يوم الثلاثاء 28 نوفمبر"
+  },
+  {
+   "id": 4,
+   "date": "2017-12-16",
+   "title": "قسط التاكسي",
+   "time": "12:00",
+   "description": "قسط التاكسي الشهري"
+  },
+  {
+   "id": 5,
+   "date": "2017-12-06",
+   "title": "عيد ميلاد فاطمة",
+   "time": "19:00",
+   "description": "عيد ميلاد أمي"
+  },
+  {
+   "id": 6,
+   "date": "2017-11-30",
+   "title": "ماتش الأهلي والزمالك",
+   "time": "20:00",
+   "description": "الماتش على التليفزيون"
+  }
+ ],
+ "sites": [
+  {
+   "id": "news",
+   "name": "بوابة القاهرة الإخبارية",
+   "url": "cairo-news.example",
+   "discoveredVia": "mail_lawyer",
+   "pages": [
+    {
+     "id": "news_traffic",
+     "url": "cairo-news.example/traffic",
+     "title": "زحام مروري على كوبري 6 أكتوبر ومحور 26 يوليو مساء اليوم",
+     "section": "أخبار مصر",
+     "author": "قسم الأخبار",
+     "date": "2017-12-15T19:00",
+     "body": "القاهرة — شهد كوبري 6 أكتوبر ومحور 26 يوليو زحاما مروريا شديدا مساء اليوم، مع خروج الأهالي للتنزه والتسوق في ليلة الجمعة.\n\nونصحت إدارة المرور السائقين باستخدام الطرق البديلة عبر كوبري الجامعة ومحور صفط اللبن، وتوقعت انفراج الحركة بعد العاشرة مساء. ولم تسجل غرفة العمليات أي حوادث جسيمة على المحورين حتى الآن.",
+     "links": [
+      {
+       "text": "طقس اليوم: موجة برد وأمطار متوقعة",
+       "url": "cairo-news.example/weather"
+      }
+     ]
+    },
+    {
+     "id": "news_hospital",
+     "url": "cairo-news.example/hospital",
+     "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
+     "date": "2017-12-15T18:00",
+     "body": "القاهرة — أفاد مصدر طبي أن المصاب في حادث فيصل يرقد بمستشفى القصر العيني، وحالته مستقرة. وكانت سيارة قد صدمت المصاب مساء الأربعاء وفرت من المكان.",
+     "links": [
+      {
+       "text": "الخبر الأصلي: سائق تاكسي يبتز رجل أعمال",
+       "url": "cairo-news.example/extortion"
+      }
+     ],
+     "section": "حوادث",
+     "author": "قسم الحوادث"
+    },
+    {
+     "id": "news_extortion",
+     "url": "cairo-news.example/extortion",
+     "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
+     "date": "2017-12-15T12:00",
+     "body": "القاهرة — قال محامي شركة زكي للمقاولات إن سائق تاكسي يبتز موكله، ويطالبه بمبلغ 50,000 جنيه مقابل عدم نشر فيديو يزعم أنه يوثق حادثة. وأضاف المحامي أن الشركة ستتخذ الإجراءات القانونية. ولم يذكر الخبر اسم المصاب في الحادثة.",
+     "links": [
+      {
+       "text": "تحديث: حالة المصاب مستقرة",
+       "url": "cairo-news.example/hospital"
+      },
+      {
+       "text": "ابحث عن: حادث فيصل",
+       "url": "search:حادث فيصل"
+      }
+     ],
+     "section": "حوادث",
+     "author": "قسم الحوادث"
+    },
+    {
+     "id": "news_cinema",
+     "url": "cairo-news.example/cinema",
+     "title": "فيلم كوميدي جديد يتصدر إيرادات السينما في عطلة نهاية الأسبوع",
+     "section": "فن",
+     "author": "قسم الفن",
+     "date": "2017-12-14T18:00",
+     "body": "تصدر فيلم «ضحكة على الماشي» إيرادات دور العرض في القاهرة والجيزة خلال عطلة نهاية الأسبوع، متفوقا على باقي الأفلام المعروضة حاليا.\n\nوقال موزعون إن الإقبال على السينما يزيد عادة في إجازة نهاية الأسبوع، خصوصا مع برودة الطقس، بينما تواصل دور العرض عرض مجموعة من الأفلام الكوميدية والرومانسية.",
+     "links": []
+    },
+    {
+     "id": "news_weather",
+     "url": "cairo-news.example/weather",
+     "title": "موجة برد تضرب القاهرة والأمطار متوقعة نهاية الأسبوع",
+     "section": "أخبار مصر",
+     "author": "قسم الأخبار",
+     "date": "2017-12-14T08:00",
+     "body": "تتوقع هيئة الأرصاد موجة برد تضرب القاهرة الكبرى خلال الأيام المقبلة، مع انخفاض درجات الحرارة إلى 9 درجات ليلا و17 درجة نهارا.\n\nوأشارت الهيئة إلى احتمال سقوط أمطار خفيفة على السواحل الشمالية مساء الجمعة، بينما تبقى الأجواء باردة على الوجه البحري والقاهرة حتى مطلع الأسبوع المقبل.",
+     "links": [
+      {
+       "text": "زحام مروري على كوبري 6 أكتوبر مساء اليوم",
+       "url": "cairo-news.example/traffic"
+      }
+     ]
+    },
+    {
+     "id": "news_gold",
+     "url": "cairo-news.example/gold",
+     "title": "استقرار أسعار الذهب وعيار 21 يسجل نحو 640 جنيه",
+     "section": "اقتصاد",
+     "author": "قسم الاقتصاد",
+     "date": "2017-12-13T10:00",
+     "body": "استقرت أسعار الذهب في السوق المحلية اليوم، وسجل جرام الذهب عيار 21 نحو 640 جنيه، بينما سجل عيار 18 نحو 548 جنيها.\n\nوأرجع تجار الاستقرار إلى هدوء الطلب في محلات الصاغة، بينما استقر سعر الدولار قرب 17 جنيها و70 قرشا في البنوك.",
+     "links": []
+    },
+    {
+     "id": "news_theft",
+     "url": "cairo-news.example/theft",
+     "title": "سرقة محل قطع غيار في شارع السودان",
+     "date": "2017-12-12T09:00",
+     "body": "القاهرة — تعرض محل قطع غيار في شارع السودان للسرقة ليلة الثلاثاء، وسرق اللصوص بضاعة من المحل. والتحقيقات جارية، ولا علاقة للحادثة بحادث فيصل.",
+     "links": [],
+     "section": "حوادث",
+     "author": "قسم الحوادث"
+    },
+    {
+     "id": "news_draw",
+     "url": "cairo-news.example/worldcup-draw",
+     "title": "مصر في مجموعة روسيا والسعودية وأوروجواي في مونديال 2018",
+     "section": "رياضة",
+     "author": "قسم الرياضة",
+     "date": "2017-12-02T14:00",
+     "body": "أسفرت قرعة كأس العالم 2018، اللي اتسحبت امبارح الجمعة في موسكو، عن وقوع منتخب مصر في المجموعة الأولى مع روسيا صاحبة الأرض والسعودية وأوروجواي.\n\nويفتتح المنتخب مشواره بمواجهة أوروجواي يوم 15 يونيو، قبل ما يقابل روسيا يوم 19 يونيو، ويختم دور المجموعات قدام السعودية يوم 25 يونيو، في أول ظهور للفراعنة في المونديال من 1990.",
+     "links": []
+    }
+   ],
+   "tagline": "أخبار القاهرة ومصر على مدار الساعة"
+  },
+  {
+   "id": "company",
+   "name": "شركة زكي للمقاولات",
+   "url": "zaki-contracting.example",
+   "discoveredVia": "mail_company",
+   "pages": [
+    {
+     "id": "company_about",
+     "url": "zaki-contracting.example/about",
+     "title": "عن الشركة",
+     "date": "2017-01-01",
+     "body": "شركة زكي للمقاولات — شركة مقاولات في الدقي، صاحبها فؤاد زكي. الشركة عندها أسطول عربيات بيستخدمه موظفين وسواقين الشركة.",
+     "links": [
+      {
+       "text": "أسطول الشركة",
+       "url": "zaki-contracting.example/fleet"
+      },
+      {
+       "text": "مشاريعنا",
+       "url": "zaki-contracting.example/projects"
+      },
+      {
+       "text": "اتصل بنا",
+       "url": "zaki-contracting.example/contact"
+      }
+     ]
+    },
+    {
+     "id": "company_fleet",
+     "url": "zaki-contracting.example/fleet",
+     "title": "أسطول الشركة",
+     "date": "2017-01-01",
+     "body": "من عربيات أسطول الشركة: كورولا سودا موديل 2010، النمرة م ر ك 5182.",
+     "links": [
+      {
+       "text": "عن الشركة",
+       "url": "zaki-contracting.example/about"
+      },
+      {
+       "text": "مشاريعنا",
+       "url": "zaki-contracting.example/projects"
+      }
+     ]
+    },
+    {
+     "id": "company_projects",
+     "url": "zaki-contracting.example/projects",
+     "title": "مشاريعنا",
+     "section": null,
+     "author": null,
+     "date": "2017-01-01",
+     "body": "من مشاريع الشركة الحالية: برج سكني في مدينة 6 أكتوبر، ومول تجاري في الدقي، وأعمال صيانة وتطوير لعدد من المدارس في محافظة الجيزة.\n\nوتعمل الشركة حاليا على تسليم وحدات البرج السكني قبل نهاية العام، بينما تستمر أعمال التشطيب في المول التجاري.",
+     "links": [
+      {
+       "text": "عن الشركة",
+       "url": "zaki-contracting.example/about"
+      },
+      {
+       "text": "أسطول الشركة",
+       "url": "zaki-contracting.example/fleet"
+      },
+      {
+       "text": "اتصل بنا",
+       "url": "zaki-contracting.example/contact"
+      }
+     ]
+    },
+    {
+     "id": "company_services",
+     "url": "zaki-contracting.example/services",
+     "title": "خدماتنا",
+     "section": null,
+     "author": null,
+     "date": "2017-01-01",
+     "body": "تقدم الشركة خدمات المقاولات العامة والتشطيبات وأعمال الصيانة للمباني السكنية والتجارية، بأطقم فنية من الشركة.\n\nللاستفسار عن الأسعار والحجز، يمكن التواصل مع إدارة الشركة في مواعيد العمل الرسمية.",
+     "links": [
+      {
+       "text": "مشاريعنا",
+       "url": "zaki-contracting.example/projects"
+      },
+      {
+       "text": "اتصل بنا",
+       "url": "zaki-contracting.example/contact"
+      }
+     ]
+    },
+    {
+     "id": "company_contact",
+     "url": "zaki-contracting.example/contact",
+     "title": "اتصل بنا",
+     "section": null,
+     "author": null,
+     "date": "2017-01-01",
+     "body": "العنوان: 12 شارع التحرير، الدقي، الجيزة.\n\nالتليفون: 02 3345 6789 — مواعيد العمل: السبت إلى الخميس، من 9 صباحا حتى 5 مساء.",
+     "links": [
+      {
+       "text": "عن الشركة",
+       "url": "zaki-contracting.example/about"
+      },
+      {
+       "text": "أسطول الشركة",
+       "url": "zaki-contracting.example/fleet"
+      }
+     ]
+    }
+   ],
+   "tagline": "مقاولات عامة — الدقي، الجيزة"
+  },
+  {
+   "id": "search",
+   "name": "ابحث",
+   "url": "search:",
+   "discoveredVia": "news_extortion",
+   "results": {
+    "حادث فيصل": [
+     {
+      "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
+      "url": "cairo-news.example/extortion",
+      "snippet": "بوابة القاهرة الإخبارية"
+     },
+     {
+      "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
+      "url": "cairo-news.example/hospital",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "سيد عبد الله": [
+     {
+      "title": "سيد عبد الله — صاحب محل قطع غيار، فيصل",
+      "url": "",
+      "snippet": "دليل المحلات"
+     },
+     {
+      "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
+      "url": "cairo-news.example/hospital",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "شركة زكي": [
+     {
+      "title": "شركة زكي للمقاولات — الدقي",
+      "url": "zaki-contracting.example/about",
+      "snippet": "شركة زكي للمقاولات"
+     },
+     {
+      "title": "أسطول الشركة",
+      "url": "zaki-contracting.example/fleet",
+      "snippet": "شركة زكي للمقاولات"
+     },
+     {
+      "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
+      "url": "cairo-news.example/extortion",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "فؤاد زكي": [
+     {
+      "title": "شركة زكي للمقاولات — الدقي",
+      "url": "zaki-contracting.example/about",
+      "snippet": "شركة زكي للمقاولات"
+     },
+     {
+      "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
+      "url": "cairo-news.example/extortion",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "القصر العيني": [
+     {
+      "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
+      "url": "cairo-news.example/hospital",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "قطع غيار": [
+     {
+      "title": "سيد عبد الله — صاحب محل قطع غيار، فيصل",
+      "url": "",
+      "snippet": "دليل المحلات"
+     },
+     {
+      "title": "سرقة محل قطع غيار في شارع السودان",
+      "url": "cairo-news.example/theft",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "فيصل": [
+     {
+      "title": "سائق تاكسي يبتز رجل أعمال بفيديو حادث",
+      "url": "cairo-news.example/extortion",
+      "snippet": "بوابة القاهرة الإخبارية"
+     },
+     {
+      "title": "المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
+      "url": "cairo-news.example/hospital",
+      "snippet": "بوابة القاهرة الإخبارية"
+     }
+    ],
+    "الدقي": [
+     {
+      "title": "شركة زكي للمقاولات — الدقي",
+      "url": "zaki-contracting.example/about",
+      "snippet": "شركة زكي للمقاولات"
+     }
+    ]
+   },
+   "tagline": "ابحث في الويب"
+  }
+ ],
+ "clues": [
+  {
+   "id": "c1",
+   "title": "الحادثة حصلت فعلا — عربية خبطت راجل وهربت",
+   "sources": [
+    "video",
+    "memo",
+    "news_extortion"
+   ],
+   "packItem": "video"
+  },
+  {
+   "id": "c2",
+   "title": "النمرة م ر ك 5182",
+   "sources": [
+    "memo",
+    "photo_hamdy_car",
+    "site_fleet"
+   ],
+   "packItem": "memo"
+  },
+  {
+   "id": "c3",
+   "title": "العربية عربية شركة زكي",
+   "sources": [
+    "site_fleet",
+    "photo_hamdy_car",
+    "talk_jaber_e6"
+   ],
+   "packItem": "hamdy_car"
+  },
+  {
+   "id": "c4",
+   "title": "حمدي كان سايق ليلة الأربعاء",
+   "sources": [
+    "talk_hamdy",
+    "photo_hamdy_car",
+    "talk_group"
+   ],
+   "packItem": "talk_hamdy"
+  },
+  {
+   "id": "c5",
+   "title": "الدين: 15 ألف جنيه من سبتمبر، ميعاد 30 نوفمبر",
+   "sources": [
+    "sms_sayed",
+    "calendar_debt",
+    "call_sayed"
+   ],
+   "packItem": "sms_sayed"
+  },
+  {
+   "id": "c6",
+   "title": "سيد كان بيضغط ويهدد بالقسم",
+   "sources": [
+    "sms_sayed",
+    "call_sayed",
+    "photo_argument_stand"
+   ],
+   "packItem": "sms_sayed"
+  },
+  {
+   "id": "c7",
+   "title": "الحادثة كانت عمد مش صدفة",
+   "sources": [
+    "sms_sayed",
+    "video",
+    "threat"
+   ],
+   "packItem": "video"
+  },
+  {
+   "id": "c8",
+   "title": "بلال اتضرب عشان الفيديو",
+   "sources": [
+    "threat",
+    "talk_jaber",
+    "photo_wound_photo"
+   ],
+   "packItem": "threat"
+  },
+  {
+   "id": "c9",
+   "title": "بلال مش مبتز — البلاغ كان علني",
+   "sources": [
+    "call_company",
+    "mail_company",
+    "talk_hamdy"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c10",
+   "title": "المصاب عايش في القصر العيني",
+   "sources": [
+    "news_hospital",
+    "talk_jaber"
+   ],
+   "packItem": "jaber_account"
+  },
+  {
+   "id": "c11",
+   "title": "الإكصدام مخبوط من أواخر نوفمبر — مش من الحادثة",
+   "sources": [
+    "photo_bilal_taxi",
+    "talk_saeed"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c12",
+   "title": "سلفة جابر 3000 جنيه، وبلال رد 1500 منها",
+   "sources": [
+    "sms_jaber",
+    "talk_jaber"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c13",
+   "title": "السرقة كانت في محل تاني وشارع تاني",
+   "sources": [
+    "news_theft",
+    "talk_jaber"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c14",
+   "title": "حجة غياب حمدي كذبة — كان عند الموقف ليلة الخميس",
+   "sources": [
+    "talk_hamdy",
+    "talk_jaber",
+    "call_log"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c15",
+   "title": "بلال ماكانش سكران — كان في وردية شغل",
+   "sources": [
+    "sms_fatma",
+    "talk_jaber",
+    "calendar_shift"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c16",
+   "title": "بلال قال لحمدي عن الفيديو الصبح",
+   "sources": [
+    "talk_hamdy",
+    "threat"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c17",
+   "title": "مكالمة الشركة 4:12 دقيقة كانت بلاغا علنيا",
+   "sources": [
+    "call_company",
+    "mail_company"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c18",
+   "title": "فؤاد صاحب العربية بس، مش السواق",
+   "sources": [
+    "site_company",
+    "photo_hamdy_car"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c19",
+   "title": "العربية هربت من غير ما تقف",
+   "sources": [
+    "video",
+    "talk_jaber"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c20",
+   "title": "الموبايل وقع وحمدي هرب قبل ما يمسحه",
+   "sources": [
+    "talk_jaber",
+    "photo_wound_photo"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c21",
+   "title": "بلال كان في وردية ليلة الحادثة",
+   "sources": [
+    "calendar_shift",
+    "memo"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c22",
+   "title": "ميعاد الدين فات يوم 30 نوفمبر",
+   "sources": [
+    "calendar_debt",
+    "sms_sayed"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c23",
+   "title": "التهديد وصل من رقم حمدي نفسه",
+   "sources": [
+    "threat",
+    "call_hamdy"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c24",
+   "title": "الفويس ميل تهديد تاني من حمدي",
+   "sources": [
+    "voicemail",
+    "call_missed_hamdy"
+   ],
+   "packItem": null
+  },
+  {
+   "id": "c25",
+   "title": "الخبر الأول ماذكرش اسم المصاب",
+   "sources": [
+    "news_extortion",
+    "news_hospital"
+   ],
+   "packItem": null
+  }
+ ],
+ "pack": [
+  {
+   "id": "video",
+   "label": "الفيديو",
+   "hint": "الجاليري — أحدث حاجة",
+   "target": {
+    "kind": "video",
+    "ref": "hit_run"
+   }
+  },
+  {
+   "id": "memo",
+   "label": "الميمو الصوتي",
+   "hint": "التسجيلات",
+   "target": {
+    "kind": "audio",
+    "ref": "memo"
+   }
+  },
+  {
+   "id": "hamdy_car",
+   "label": "صورة حمدي مع العربية",
+   "hint": "الجاليري — 8 ديسمبر",
+   "target": {
+    "kind": "photo",
+    "ref": "hamdy_car"
+   }
+  },
+  {
+   "id": "talk_hamdy",
+   "label": "شات Hangouts مع حمدي",
+   "hint": "Hangouts — حمدي",
+   "target": {
+    "kind": "talk",
+    "ref": 1
+   }
+  },
+  {
+   "id": "sms_sayed",
+   "label": "SMS سيد (الدين)",
+   "hint": "الرسايل — سيد عبد الله",
+   "target": {
+    "kind": "sms",
+    "ref": 4
+   }
+  },
+  {
+   "id": "call_sayed",
+   "label": "مكالمة سيد",
+   "hint": "سجل المكالمات — الثلاثاء 12 ديسمبر",
+   "target": {
+    "kind": "call",
+    "ref": "sayed"
+   }
+  },
+  {
+   "id": "argument_photo",
+   "label": "صورة الخناقة",
+   "hint": "الجاليري — 12 ديسمبر",
+   "target": {
+    "kind": "photo",
+    "ref": "argument_stand"
+   }
+  },
+  {
+   "id": "threat",
+   "label": "التهديد",
+   "hint": "SMS حمدي + البريد الصوتي",
+   "target": {
+    "kind": "sms",
+    "ref": 1
+   }
+  },
+  {
+   "id": "jaber_account",
+   "label": "شهادة جابر",
+   "hint": "Hangouts — جابر",
+   "target": {
+    "kind": "talk",
+    "ref": 2
+   }
+  }
+ ],
+ "deductions": {
+  "d1": {
+   "question": "إيه اللي حصل لبلال يوم الخميس؟",
+   "options": [
+    "اتضرب عشان الفيديو",
+    "وقع وهو سكران",
+    "اتخانق على فلوس",
+    "عمل حادثة وهو سايق"
+   ],
+   "correct": 0
+  },
+  "t1": {
+   "title": "رتّب اللي حصل الأربعاء والخميس بالترتيب الصحيح",
+   "items": [
+    "بلال صوّر الحادثة",
+    "بلال سجّل الميمو",
+    "بلال قال لحمدي الصبح",
+    "بلال كلّم الشركة العصر",
+    "رسالة التهديد",
+    "الضرب في الحارة"
+   ],
+   "order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "shuffle": [
+    3,
+    0,
+    5,
+    1,
+    4,
+    2
+   ]
+  },
+  "d2": {
+   "title": "القرار النهائي",
+   "questions": [
+    {
+     "q": "مين اللي كان سايق؟",
+     "options": [
+      {
+       "text": "حمدي",
+       "result": "correct"
+      },
+      {
+       "text": "فؤاد زكي",
+       "result": "c1"
+      },
+      {
+       "text": "بلال",
+       "result": "c4"
+      },
+      {
+       "text": "سواق مجهول",
+       "result": "c1"
+      }
+     ]
+    },
+    {
+     "q": "تعمل إيه بالفيديو؟",
+     "options": [
+      {
+       "text": "أوديه للبوليس",
+       "result": "correct"
+      },
+      {
+       "text": "أمسحه",
+       "result": "c2"
+      },
+      {
+       "text": "أواجه حمدي بيه لوحدي",
+       "result": "c3"
+      }
+     ]
+    },
+    {
+     "q": "إيه أقوى دليل؟",
+     "options": [
+      {
+       "text": "الفيديو والميمو والتهديد مع بعض",
+       "result": "correct"
+      },
+      {
+       "text": "الفيديو لوحده",
+       "result": "c1"
+      },
+      {
+       "text": "شهادة جابر لوحدها",
+       "result": "c1"
+      },
+      {
+       "text": "النمرة لوحدها",
+       "result": "c1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "endings": {
+  "a": {
+   "title": "الحقيقة كاملة",
+   "text": "الفيديو والحزمة يتقدموا للبوليس؛ حمدي يتقبض عليه؛ أهل سيد يعرفوا الحقيقة؛ تهمة الابتزاز ضد بلال تسقط؛ فؤاد يتبرأ من السواقة — عربيته بس. بلال يسترجع كرامته."
+  },
+  "b": {
+   "title": "نص الحقيقة",
+   "text": "الفيديو يوصل للبوليس والحادثة تتسجل، وبلال يتبرأ من الابتزاز — لكن حمدي مش متحدد كسواق، والقضية تفضل «هروب مجهول»، وأهل سيد مبيعرفوش مين عمل كده. العدالة ناقصة."
+  },
+  "c": {
+   "variants": {
+    "c1": {
+     "title": "خطوة غلط — اتهام فؤاد",
+     "text": "بلال يتهم صاحب العربية بالسواقة. فؤاد يثبت إنه كان في فرح عائلي ليلة الأربعاء، عنده شهود، ويرفع قضية تشهير على بلال. حمدي يهرب."
+    },
+    "c2": {
+     "title": "خطوة غلط — مسح الفيديو",
+     "text": "بلال يمسح الفيديو خوفا من التهديد. الدليل الوحيد يضيع؛ تهمة الابتزاز تفضل معلقة؛ حمدي حر."
+    },
+    "c3": {
+     "title": "خطوة غلط — مواجهة حمدي لوحده",
+     "text": "بلال يواجه حمدي في الموقف من غير بوليس. حمدي يهدده تاني، والموقف يتوتر، والفيديو يبقى في خطر."
+    },
+    "c4": {
+     "title": "خطوة غلط — بلال يتهم نفسه",
+     "text": "بلال يقول إنه هو اللي كان سايق العربية ليلة الأربعاء. البوليس ياخد كلامه على محمل الجد، والفيديو اللي بيبرّئه محدش بيفتحه؛ حمدي يختفي من الصورة، وتهمة الابتزاز تفضل معلقة على بلال."
+    }
+   }
+  }
+ },
+ "eventsScript": [
+  {
+   "id": "e1",
+   "trigger": "game_start",
+   "delaySec": 5,
+   "action": {
+    "type": "sms",
+    "contact": 5,
+    "body": "صحيت يا بلال؟",
+    "time": "2017-12-16T08:00",
+    "notification": {
+     "title": "رسالة جديدة من فاطمة",
+     "detail": "صحيت يا بلال؟",
+     "app": "messaging",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "e2",
+   "trigger": "video_opened",
+   "delaySec": 8,
+   "action": {
+    "type": "talk",
+    "contact": 2,
+    "messages": [
+     "يا بلال أنا اللي صرخت ليلة الخميس في الحارة، شفت حمدي فوقك وهو بيضربك على راسك",
+     "وسمعت الراجل اللي اتخبط عايش في القصر العيني"
+    ],
+    "time": "2017-12-15T17:00",
+    "notification": {
+     "title": "رسالة جديدة من جابر على Hangouts",
+     "detail": "شفت حمدي فوقك في الحارة ليلة الخميس",
+     "app": "talk",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "e3",
+   "trigger": "lawyer_mail_opened",
+   "delaySec": 6,
+   "action": {
+    "type": "notify_audio",
+    "audio": "voicemail",
+    "notification": {
+     "title": "بريد صوتي جديد",
+     "detail": "من حمدي — الجمعة 11:00",
+     "app": "recordings",
+     "target": "voicemail"
+    }
+   }
+  },
+  {
+   "id": "e4",
+   "trigger": "hamdy_car_photo_opened",
+   "delaySec": 8,
+   "action": {
+    "type": "notify",
+    "notification": {
+     "title": "بوابة القاهرة",
+     "detail": "تحديث: المصاب في حادث فيصل يرقد بالقصر العيني وحالته مستقرة",
+     "app": "browser",
+     "url": "cairo-news.example/hospital"
+    }
+   }
+  },
+  {
+   "id": "e5",
+   "trigger": "d1_passed",
+   "delaySec": 6,
+   "action": {
+    "type": "talk",
+    "contact": 1,
+    "messages": [
+     "إنت كويس؟ سمعت إنك تعبان. أنا كنت في البيت مع أهلي ليلة الخميس، معرفتش اللي حصلك غير دلوقتي"
+    ],
+    "time": "2017-12-16",
+    "notification": {
+     "title": "رسالة جديدة من حمدي على Hangouts",
+     "detail": "إنت كويس؟ سمعت إنك تعبان",
+     "app": "talk",
+     "target": 1
+    }
+   }
+  },
+  {
+   "id": "e6",
+   "trigger": "argument_photo_opened",
+   "delaySec": 10,
+   "action": {
+    "type": "talk",
+    "contact": 2,
+    "messages": [
+     "العربية اللي خبطت الراجل دي عربية الشركة، أنا عارفها، الكورولا السودا بتاعة البيه"
+    ],
+    "time": "2017-12-15",
+    "notification": {
+     "title": "رسالة جديدة من جابر على Hangouts",
+     "detail": "دي عربية الشركة",
+     "app": "talk",
+     "target": 2
+    }
+   }
+  },
+  {
+   "id": "e7",
+   "trigger": "pack_pinned_7",
+   "delaySec": 8,
+   "action": {
+    "type": "sms",
+    "contact": 5,
+    "body": "روح القسم يا بلال",
+    "notification": {
+     "title": "رسالة جديدة من فاطمة",
+     "detail": "روح القسم يا بلال",
+     "app": "messaging",
+     "target": 5
+    }
+   }
+  },
+  {
+   "id": "e8",
+   "trigger": "chapter4_entered",
+   "delaySec": 5,
+   "action": {
+    "type": "missed_call",
+    "number": "02 3381 0000",
+    "notification": {
+     "title": "مكالمة فائتة",
+     "detail": "قسم شرطة بولاق الدكرور",
+     "app": "phone"
+    }
+   }
+  }
+ ],
+ "chapters": [
+  {
+   "id": 1,
+   "title": "صحيت من النوم",
+   "objective": "شوف آخر حاجة على موبايلك — افتح الفيديو واقرأ إيميل المحامي أو الخبر أو رسالة سيد.",
+   "hint": "الفيديو في الجاليري أحدث حاجة، وإيميل المحامي لسه مقروء.",
+   "gate": {
+    "requires": [
+     "video_opened"
+    ],
+    "any2": [
+     "lawyer_read",
+     "news_read",
+     "sayed_read"
+    ]
+   }
+  },
+  {
+   "id": 2,
+   "title": "تلات أيام ضايعة",
+   "objective": "ركّب الأربعاء والخميس والجمعة من الرسايل والشاتات والصور والمكالمات.",
+   "hint": "الميمو الصوتي والتسجيلات هيفكروك بحاجات مهمة.",
+   "gate": {
+    "requires": [
+     "d1_passed"
+    ]
+   }
+  },
+  {
+   "id": 3,
+   "title": "مين اللي سايق",
+   "objective": "قارن الروايات: مين اللي كان سايق فعلا؟",
+   "hint": "حمدي قال إنه كان راجع بالعربية 11 وربع بالليل.",
+   "gate": {
+    "requires": [
+     "t1_passed"
+    ]
+   }
+  },
+  {
+   "id": 4,
+   "title": "الفيديو",
+   "objective": "جمّع حزمة الأدلة (9 عناصر) وقرر هتعمل إيه بالفيديو.",
+   "hint": "ثبّت كل دليل تلاقيه من دفتر الملاحظات.",
+   "gate": null
+  }
+ ]
 }

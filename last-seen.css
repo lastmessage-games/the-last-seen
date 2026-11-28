@@ -90,23 +90,7 @@
   font: inherit; text-decoration: underline; direction: ltr; unicode-bidi: embed;
 }
 
-/* Caption + neutral note under a Gallery photo. */
-.gallery-caption {
-  background: #111; color: #eee; padding: 8px 12px; font-size: 13px;
-  line-height: 1.5; direction: rtl; text-align: right; border-top: 1px solid #333;
-}
-.gallery-caption b { display: block; font-size: 13.5px; }
-.gallery-caption span { color: #bbb; font-size: 12.5px; }
-
-/* Real <video> player replacing the simulated ICS movie player for the story clip. */
-.icm-real-frame { flex: 1; display: flex; flex-direction: column; background: #000; min-height: 0; }
-.icm-real-frame video { width: 100%; flex: 1; min-height: 0; background: #000; }
-.icm-temp {
-  color: #ffe082; background: #3a2f00; font-size: 12px; padding: 6px 10px;
-  margin: 0; direction: rtl; text-align: right;
-}
-
-/* In-game websites (rendered from story.json) — 2012 Egyptian web look. */
+/* In-game websites (rendered from story.json) — 2017 Egyptian web look. */
 .ls-web { direction: rtl; text-align: right; }
 .ls-web-masthead { padding: 10px 12px 8px; margin-bottom: 10px; border-radius: 3px; }
 .ls-web-site-news .ls-web-masthead { background: #8f1d21; color: #fff; }
@@ -156,3 +140,6 @@
   background: #2d6a4f; color: #fff; border: none; padding: 8px 14px;
   border-radius: 3px; font: inherit; font-size: 14px; cursor: pointer;
 }
+
+/* Real <video> for the story clip in the Nougat Photos viewer. */
+.ngphotos-canvas video.ngphotos-realvideo { width: 100%; height: 100%; object-fit: contain; background: #000; display: block; }
