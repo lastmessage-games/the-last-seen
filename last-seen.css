@@ -48,6 +48,10 @@
   display: inline-block; background: #7a5a00; color: #ffe082; border-radius: 3px;
   font-size: 11.5px; padding: 1px 7px; margin-inline-start: 6px;
 }
+/* .ls-badge's display above overrides the [hidden] attribute's UA rule
+   (display:none), so a hidden badge used to show anyway — that is how the
+   "temporary (silent)" label survived on the real recordings. */
+.ls-badge[hidden] { display: none; }
 .ls-pack-row {
   display: flex; align-items: center; gap: 8px; padding: 7px 0;
   border-bottom: 1px solid #333;
@@ -91,7 +95,7 @@
 }
 
 /* In-game websites (rendered from story.json) — 2017 Egyptian web look. */
-.ls-web { direction: rtl; text-align: right; }
+.ls-web { direction: rtl; text-align: right; overflow-wrap: break-word; }
 .ls-web-masthead { padding: 10px 12px 8px; margin-bottom: 10px; border-radius: 3px; }
 .ls-web-site-news .ls-web-masthead { background: #8f1d21; color: #fff; }
 .ls-web-site-company .ls-web-masthead { background: #1f3a5f; color: #fff; }

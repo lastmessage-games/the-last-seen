@@ -273,11 +273,19 @@
     var currentView = null, viewData = null;
     var session = { t1Order: null, d2Step: 0, d2Answers: [], d2Msg: '' };
 
+    var stickyHtml = null;
     function updateSticky() {
       var ch = chapterDef(chapter());
-      sticky.innerHTML = '<b>الفصل ' + chapter() + ': ' + esc(ch.title) + '</b>' +
+      var html = '<b>الفصل ' + chapter() + ': ' + esc(ch.title) + '</b>' +
         esc(ch.objective) + '<br><small>دفتر الملاحظات — اضغط هنا</small>';
-      sticky.style.display = (ui.view === 'home' && !ui.overlay && !ui.sleeping) ? '' : 'none';
+      /* Write only when the text actually changed: rewriting innerHTML on
+         every sync cycle re-triggers the MutationObserver, which re-runs
+         sync, which rewrites again — a self-sustaining loop that also
+         destroyed and recreated the pin button every frame (see
+         syncPinButton). */
+      if (html !== stickyHtml) { sticky.innerHTML = html; stickyHtml = html; }
+      var disp = (ui.view === 'home' && !ui.overlay && !ui.sleeping) ? '' : 'none';
+      if (sticky.style.display !== disp) sticky.style.display = disp;
     }
 
     function openOverlay() { overlayRoot.classList.add('open'); }
@@ -323,20 +331,33 @@
           '<span class="ls-sub">' + (d2 ? '✓ اتاخد القرار: ' + esc(d2) : chapter() < 4 ? 'بيتفتح في الفصل 4' : 'مثبّت ' + L.pinned.length + ' من 9 أدلة') + '</span></button>' +
           '<h3>التسجيلات</h3>' +
           '<button class="ls-btn" data-ls="recordings">التسجيلات الصوتية (' + S.audios.length + ')' +
-          '<span class="ls-sub">الميمو والبريد الصوتي</span></button>' +
+          (S.audios.some(function (a) { return L.audioNew[a.id]; }) ? ' <span class="ls-badge">جديد</span>' : '') +
+          '<span class="ls-sub">الميمو والبريد الصوتي — اسمعهم هنا، هما دليلين في الحزمة</span></button>' +
           '<button class="ls-btn" data-ls="reset">إعادة اللعب من الأول<span class="ls-sub">بيمسح التقدم والحفظ</span></button>');
       } else if (currentView === 'recordings') {
+        /* "جديد" is per-recording until the player actually opens this page;
+           opening it marks them heard (cleared below, after the sheet is
+           built from the pre-clear flags). */
+        var isNew = {};
+        S.audios.forEach(function (a) { isNew[a.id] = !!L.audioNew[a.id]; });
         sheet('<h2>التسجيلات</h2>' + S.audios.map(function (a) {
           var packId = a.id === 'memo' ? 'memo' : 'threat';
           var pinned = isPinned(packId);
-          return '<h3>' + esc(a.title) + (L.audioNew[a.id] ? ' <span class="ls-badge">جديد</span>' : '') +
-            '<span class="ls-badge ls-audio-badge" data-audio="' + esc(a.id) + '" hidden>تسجيل مؤقت (صامت)</span></h3>' +
+          return '<h3>' + esc(a.title) + (isNew[a.id] ? ' <span class="ls-badge">جديد</span>' : '') +
+            /* The "temporary (silent)" badge only ever applies to a placeholder
+               recording. The real audios are real speech, so they must never
+               carry it — rendering it only for placeholders (plus the CSS
+               [hidden] guard) makes that impossible by construction. */
+            (a.placeholder ? '<span class="ls-badge ls-audio-badge" data-audio="' + esc(a.id) + '" hidden>تسجيل مؤقت (صامت)</span>' : '') + '</h3>' +
             '<p class="ls-muted">' + esc(a.date) + '</p>' +
             '<audio class="ls-audio" controls preload="metadata" src="' + esc(a.file) + '"></audio>' +
             '<p class="ls-transcript">' + esc(a.transcript) + '</p>' +
             '<button class="ls-pin-mini' + (pinned ? ' pinned' : '') + '" data-ls="pin" data-id="' + packId + '">' +
             (pinned ? '✓ مثبّت في الحزمة' : 'ثبّت الدليل') + '</button>';
         }).join('') + '<button class="ls-btn" data-ls="notebook">رجوع للدفتر</button>');
+        var hadNew = false;
+        S.audios.forEach(function (a) { if (L.audioNew[a.id]) { L.audioNew[a.id] = false; hadNew = true; } });
+        if (hadNew) save();
         S.audios.forEach(function (a) { detectSilence(a); });
       } else if (currentView === 'chapter') {
         var n = viewData.n, c2 = chapterDef(n);
@@ -436,7 +457,7 @@
     }
 
     /* ---------- contextual pin button inside shell apps ---------- */
-    var pinBtn = null;
+    var pinBtn = null, pinTimer = null;
     function packForContext() {
       if (ui.view === 'photos' && c.ui.photos && (c.ui.photos.page === 'photo' || c.ui.photos.page === 'editor')) {
         var p = NG.photoLibrary.find(c, c.ui.photos.photo);
@@ -461,9 +482,42 @@
     }
     function syncPinButton() {
       var id = packForContext();
-      if (pinBtn) { pinBtn.remove(); pinBtn = null; }
-      if (!id || overlayRoot.classList.contains('open')) return;
+      if (!id || overlayRoot.classList.contains('open')) {
+        if (pinTimer) { clearTimeout(pinTimer); pinTimer = null; }
+        if (pinBtn) { pinBtn.remove(); pinBtn = null; }
+        return;
+      }
       var pinned = isPinned(id);
+      /* NEVER replace the button node for the same context: it used to be
+         removed and recreated on every sync cycle (~60×/s — sync runs on
+         every MutationObserver tick). A real tap's pointerdown then lands on
+         one node and its pointerup on the replacement, so the click fires on
+         their common ancestor (#viewport) instead of the button — and
+         element-based clicks go stale between lookup and tap. Update the
+         one node in place; replace it only when the context changes or the
+         viewport was rebuilt (isConnected false). */
+      if (pinBtn && pinBtn.isConnected && pinBtn.dataset.id === id) {
+        pinBtn.classList.toggle('pinned', pinned);
+        pinBtn.textContent = pinned ? '✓ مثبّت في حزمة الأدلة' : '📌 ثبّت الدليل';
+        return;
+      }
+      /* The shell slides the viewport in on every view change (the 350 ms
+         'open' transition: translateY(8%), ~47 px on this phone). A button
+         appended mid-slide sits that far below its settled spot — in
+         Hangouts that is on top of the navigation bar, so a tap there hits
+         the Home key and the phone goes home instead of pinning. Wait the
+         slide out (one 400 ms retry; the retry re-reads the context, so a
+         stale button can never appear). */
+      var vp = c.el.viewport;
+      if (vp && typeof vp.getAnimations === 'function' &&
+          vp.getAnimations().some(function (a) { return a.playState === 'running'; })) {
+        if (!pinTimer) {
+          pinTimer = setTimeout(function () { pinTimer = null; syncPinButton(); }, 400);
+        }
+        return;
+      }
+      if (pinTimer) { clearTimeout(pinTimer); pinTimer = null; }
+      if (pinBtn) { pinBtn.remove(); pinBtn = null; }
       pinBtn = el('<button class="ls-pin-btn' + (pinned ? ' pinned' : '') + '" data-ls="pin" data-id="' + esc(id) + '">' +
         (pinned ? '✓ مثبّت في حزمة الأدلة' : '📌 ثبّت الدليل') + '</button>');
       c.el.viewport.appendChild(pinBtn);
@@ -752,8 +806,20 @@
     /* ---------- the shell's story-page provider (NG.web.page asks it first) ---------- */
     (NG.webPages = NG.webPages || []).push(function (raw) {
       var html = renderSite(raw);
-      if (html === null) return null;
-      return {url: raw, title: siteTitle(raw), html: html, secure: false};
+      if (html !== null) return {url: raw, title: siteTitle(raw), html: html, secure: false};
+      /* Typed in Chrome's address bar, a game address is normalized first
+         (NG.web.normalize: "cairo-news.example" -> "http://cairo-news.example",
+         and the omnibox suggestion goes through the same path) — but the
+         story URLs are bare, so the bare form never matches. Accept the
+         scheme/www-stripped form and answer with the canonical bare URL,
+         exactly like a link tap: the tab then stores the bare URL, so the
+         news_read flag and bookmarks behave the same as from a link. */
+      var canon = String(raw || '').replace(/^https?:\/\//i, '').replace(/^www\./i, '').replace(/\/$/, '');
+      if (canon && canon !== raw) {
+        html = renderSite(canon);
+        if (html !== null) return {url: canon, title: siteTitle(canon), html: html, secure: false};
+      }
+      return null;
     });
 
     /* ---------- public surface for the shell patches ---------- */
