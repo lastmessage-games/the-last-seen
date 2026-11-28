@@ -15,6 +15,7 @@ jobs:
         run: |
           if [ ! -f site.zip ]; then echo "no site.zip, nothing to do"; exit 0; fi
           unzip -o site.zip -d unpacked
+          find . -mindepth 1 -maxdepth 1 ! -name '.git' ! -name '.github' ! -name 'unpacked' ! -name 'site.zip' -exec rm -rf {} +
           shopt -s dotglob nullglob
           mv unpacked/* .
           rm -rf unpacked site.zip
